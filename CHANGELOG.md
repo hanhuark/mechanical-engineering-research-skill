@@ -2,6 +2,17 @@
 
 All notable changes to the Thermal-Fluid Research Workflow Plugin are documented here.
 
+## Unreleased
+
+### Added
+
+- Native Google Antigravity skill entrypoint at `.agents/skills/mechanical-engineering-research/`.
+- Antigravity installation guide for repository, project, global, and remote-agent use in [`docs/ANTIGRAVITY.md`](docs/ANTIGRAVITY.md).
+
+### Changed
+
+- README now documents the shared-core, thin-adapter compatibility model across Codex, Claude Code, Antigravity, and future harnesses.
+
 ## v0.2.0 - 2026-06-09
 
 ### Added

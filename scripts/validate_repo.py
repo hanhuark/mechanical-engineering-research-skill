@@ -131,6 +131,8 @@ def validate_docs() -> None:
         "assets/workflow.mmd",
         "examples/showcase/README.md",
         "docs/GITHUB_TOPICS.md",
+        "docs/ANTIGRAVITY.md",
+        ".agents/skills/mechanical-engineering-research/SKILL.md",
     ]:
         require_file(required)
 
@@ -190,12 +192,29 @@ def validate_skill_resources() -> None:
                 fail(f"{path} is missing manuscript-style safeguard: {phrase}")
 
 
+def validate_antigravity_adapter() -> None:
+    adapter = require_file(
+        ".agents/skills/mechanical-engineering-research/SKILL.md"
+    ).read_text(encoding="utf-8")
+    if not adapter.startswith("---\n"):
+        fail("Antigravity adapter missing frontmatter")
+    for required in [
+        "name: mechanical-engineering-research",
+        "description:",
+        "../../../skills/mechanical-engineering-research/SKILL.md",
+        "canonical skill",
+    ]:
+        if required not in adapter:
+            fail(f"Antigravity adapter missing required content: {required}")
+
+
 def main() -> int:
     validate_docs()
     validate_manifests()
     validate_commands()
     validate_eval_fixtures()
     validate_skill_resources()
+    validate_antigravity_adapter()
     validate_markdown_links()
     print("Repository validation passed.")
     return 0
