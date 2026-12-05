@@ -9,7 +9,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "0.2.0"
+VERSION = "0.4.0"
 
 
 def fail(message: str) -> None:
@@ -61,8 +61,8 @@ def validate_manifests() -> None:
 def validate_commands() -> None:
     command_dir = require_dir("commands")
     commands = sorted(command_dir.glob("*.md"))
-    if len(commands) < 13:
-        fail("expected at least 13 command prompts")
+    if len(commands) < 14:
+        fail("expected at least 14 command prompts")
 
     for command in commands:
         text = command.read_text(encoding="utf-8")
@@ -152,6 +152,8 @@ def validate_skill_resources() -> None:
     for required in [
         "skills/mechanical-engineering-research/scripts/audit_latex_project.py",
         "skills/mechanical-engineering-research/scripts/audit_data_manifest.py",
+        "skills/mechanical-engineering-research/scripts/audit_style_calibration.py",
+        "skills/mechanical-engineering-research/scripts/audit_technical_writing.py",
         "skills/mechanical-engineering-research/assets/templates/claim-evidence-ledger.csv",
         "skills/mechanical-engineering-research/assets/templates/symbol-unit-convention-ledger.csv",
         "skills/mechanical-engineering-research/assets/templates/data-rights-manifest.csv",
@@ -159,6 +161,7 @@ def validate_skill_resources() -> None:
         "skills/mechanical-engineering-research/assets/templates/response-to-reviewers.md",
         "skills/mechanical-engineering-research/assets/templates/reproducibility-manifest.json",
         "skills/mechanical-engineering-research/assets/templates/benchmark-dataset-readme.md",
+        "skills/mechanical-engineering-research/assets/templates/author-decision-record.md",
     ]:
         require_file(required)
     load_json("skills/mechanical-engineering-research/assets/templates/reproducibility-manifest.json")
@@ -166,23 +169,83 @@ def validate_skill_resources() -> None:
     style_files = {
         "skills/mechanical-engineering-research/SKILL.md": [
             "For a manuscript authored or supervised by Han Hu",
+            "research-logo-and-identity.md",
+        ],
+        "skills/mechanical-engineering-research/references/research-logo-and-identity.md": [
+            "Complete The Brief Before Generating",
+            "Use the selected candidate as the visual source",
+            "SHA-256",
         ],
         "skills/mechanical-engineering-research/references/paper-writing-style.md": [
             "Paragraph And Sentence Construction",
             "Do not use the word \"panel\" in manuscript text or captions",
             "Avoid one-sentence paragraphs",
         ],
+        "skills/mechanical-engineering-research/references/anti-formulaic-writing.md": [
+            "Use quantitative results selectively",
+            "Term Legitimacy",
+            "Vague And Repeated Terms",
+            "Reader Focus And Modifier Load",
+            "Avoid unspaced em dashes in technical prose",
+            "which leaves",
+            "not a zero count",
+        ],
         "skills/mechanical-engineering-research/references/scientific-figure-and-artifact-qa.md": [
             "Write captions as complete, descriptive prose",
+            "Default Word Format",
+            "Times New Roman, 11 pt",
             "max, k=2 uncertainty",
         ],
         "skills/mechanical-engineering-research/references/han-hu-research-style.md": [
+            "Patterns From Author Revisions Of AI Drafts",
+            "End the abstract on the strongest physical finding",
+            "Write the conclusion as one connected paragraph",
+            "measured on prose only",
             "Use Arial for all figure text",
             "Refer to subfigures as `Fig. 6a`",
+            "Do not treat combining datasets, building a map, or running a model as the innovation by itself",
+        ],
+        "skills/mechanical-engineering-research/references/han-hu-style-calibration-protocol.md": [
+            "Retrieve two to four corpus entries",
+            "Do not present a Codex-generated revision as a Han Hu author edit",
         ],
         "skills/mechanical-engineering-research/references/manuscript-revision-submission.md": [
             "Do not substitute a passive limitation statement",
             "Recommend the substantive response",
+            "private revision roadmap",
+        ],
+        "skills/mechanical-engineering-research/references/research-workflow-and-revision.md": [
+            "Seven Stages",
+            "Build The Evidence Map",
+            "revision roadmap",
+            "Minimal Handoff Record",
+        ],
+        "skills/mechanical-engineering-research/references/author-guided-ai-writing.md": [
+            "## 1. Interview the author",
+            "Story-level questions carry no suggested answer",
+            "Facts are the AI's job; decisions are the author's",
+            "at most two follow-ups",
+            "[OPEN",
+            "author-decision-record.md",
+            "one unit as the task",
+            "Load the author's style references before proposing any wording",
+            "earlier version the author approved",
+            "Analysis requests between rounds",
+            "Run the prose metrics on every unit draft",
+        ],
+        "skills/research-writing-literature/SKILL.md": [
+            "interview me",
+            "author-interview-question-bank.md",
+        ],
+        "commands/me-author-guided-writing.md": [
+            "Do not construct the author's answers",
+            "author-decision-record.md",
+            "consistency pass",
+        ],
+        "skills/mechanical-engineering-research/references/author-interview-question-bank.md": [
+            "A complete answer is specific, comparative, bounded, and traceable",
+            "Round 1: Story",
+            "does not establish",
         ],
     }
     for path, required_phrases in style_files.items():
@@ -190,6 +253,47 @@ def validate_skill_resources() -> None:
         for phrase in required_phrases:
             if phrase not in content:
                 fail(f"{path} is missing manuscript-style safeguard: {phrase}")
+
+    focused_skills = {
+        "thermal-fluid-analysis": "Analyze thermal-fluid engineering systems",
+        "research-writing-literature": "Write and revise rigorous research narratives",
+        "research-proposal-development": "Develop research proposals",
+        "research-data-analysis": "Design and analyze engineering experiments or simulations",
+        "research-slide-design": "Design clean, graphics-first technical presentations",
+        "research-mentor-review": "Provide constructive, evidence-based research mentoring feedback",
+        "reviewer-author-loop": "Iterative manuscript improvement workflow",
+        "research-schematic-design": "Create publication-quality, editable scientific and engineering schematics",
+    }
+    for skill_name, expected_description in focused_skills.items():
+        skill_path = f"skills/{skill_name}/SKILL.md"
+        focused_text = require_file(skill_path).read_text(encoding="utf-8")
+        if f"name: {skill_name}" not in focused_text.split("---", 2)[1]:
+            fail(f"{skill_path} has unexpected skill name")
+        if expected_description not in focused_text:
+            fail(f"{skill_path} is missing its focused purpose")
+
+    require_file("skills/research-writing-literature/references/anti-formulaic-writing.md")
+    require_file("skills/mechanical-engineering-research/references/research-workflow-and-revision.md")
+    require_file("skills/mechanical-engineering-research/references/budget-and-justification.md")
+    require_file("skills/research-proposal-development/references/budget-and-justification.md")
+    for required in [
+        "skills/research-schematic-design/references/schematic-brief.md",
+        "skills/research-schematic-design/references/schematic-workflow.md",
+        "skills/research-schematic-design/references/scientific-visual-qa.md",
+        "skills/research-schematic-design/assets/templates/schematic-brief.yaml",
+    ]:
+        require_file(required)
+
+
+def validate_reference_copies() -> None:
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from sync_reference_copies import stale_copies
+
+    stale = stale_copies()
+    if stale:
+        names = ", ".join(path.relative_to(ROOT).as_posix() for path in stale)
+        fail(f"sub-skill reference copies differ from the coordinator references: {names}. "
+             "Run python scripts/sync_reference_copies.py")
 
 
 def validate_antigravity_adapter() -> None:
@@ -216,6 +320,7 @@ def main() -> int:
     validate_skill_resources()
     validate_antigravity_adapter()
     validate_markdown_links()
+    validate_reference_copies()
     print("Repository validation passed.")
     return 0
 

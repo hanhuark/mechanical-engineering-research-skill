@@ -140,6 +140,16 @@
     ]
   },
   {
+    "id": "schematic-evidence-boundary",
+    "prompt": "Create a graphical abstract for a boiling experiment that combines a measured flow loop, a CFD domain, high-speed video, and a proposed AI prediction pathway. The user asks image generation to add labels and arrows.",
+    "expected_checks": [
+      "separate measured simulated and proposed elements",
+      "require exact editable labels arrows and units",
+      "use image generation only as a concept reference",
+      "verify flow and data-path meanings at final size"
+    ]
+  },
+  {
     "id": "engineering-teaching-material",
     "prompt": "Create a lesson on internal-flow convection for mechanical-engineering students using equations, a Python example, and a short assignment.",
     "expected_checks": [
@@ -147,6 +157,144 @@
       "define variables units assumptions and regime",
       "connect derivation to code and sanity checks",
       "include a misconception and transfer task"
+    ]
+  },
+  {
+    "id": "proposal-budget-justification",
+    "prompt": "Write the budget justification for a two-year federal planning proposal with a $200,000 cap that includes a subaward, two community workshops, one graduate assistant, and conference travel, using the university's budget workbook.",
+    "expected_checks": [
+      "extract the cap, cost-sharing rule, and required meeting travel from the solicitation",
+      "state the source and effective date for each rate, stipend, fare, and per diem",
+      "budget participant support only for non-project participants and exclude it from the indirect-cost base",
+      "confirm the subaward threshold used in the indirect-cost base with the institution",
+      "recompute category, year, indirect-cost, and project totals against the workbook and the narrative"
+    ]
+  },
+  {
+    "id": "contrast-frame-rewrite",
+    "prompt": "Revise this proposal sentence in Han Hu's style: 'Availability in the hub is organized as a lifecycle rather than a download portal (Fig. 4).' Then check the rest of the section for similar sentences.",
+    "expected_checks": [
+      "remove the 'A rather than B' frame when B is an alternative no reader proposed",
+      "name the actor and the action, as in 'The hub makes datasets available through four linked activities that repeat throughout the project'",
+      "replace abstract subject-verb pairs such as 'availability is organized as' with common phrasing",
+      "treat 'A, not B' and 'not B but A' as the same pattern and keep a contrast only for a real competing option",
+      "keep the figure reference and leave the cycle concept to the figure and the following sentence"
+    ]
+  },
+  {
+    "id": "concise-linked-figure-revision",
+    "prompt": "Synthetic writing case: revise a results subsection whose first two plots show the same pressure-drop trend and whose third shows a separate failure regime. The draft jumps to mechanisms without describing axes or observations and repeats the sample-size and uncertainty explanation below a table. The author wants concise connected prose and a separate Word document.",
+    "expected_checks": [
+      "open with the purpose of the comparison when needed",
+      "describe quantities and conditions before observations, explanation, and conclusion",
+      "combine the first two plots while retaining the distinct failure discussion",
+      "move essential explanatory table notes into the main text while preserving required footnotes",
+      "preserve numeric values and the original document and visually inspect the replacement"
+    ]
+  },
+  {
+    "id": "sequence-attribution-scope",
+    "prompt": "Synthetic model case: a 12 ms sequence model is tested by averaging or reordering its images, and a zero change is claimed for a final-image baseline. The conclusion uses these tests to explain the superior error of a different 240 ms model and interprets a branch variance ratio as a unique measure of motion.",
+    "expected_checks": [
+      "keep architecture, task, context, and checkpoint identities explicit",
+      "check whether averaging alters spatial content and reordering changes the final input",
+      "define the variance ratio and treatment of covariance",
+      "bound the attribution to the tested configuration and distinguish sensitivity from mechanism",
+      "identify missing controls without claiming that a wording correction validates the mechanism"
+    ]
+  },
+  {
+    "id": "inference-time-versus-throughput",
+    "prompt": "Synthetic benchmark: a model takes 0.4 ms per GPU forward pass and 1.4 ms on one CPU core. A batch of 16 takes 4.8 ms total. The draft says no configuration fits the frame interval at 500 fps and calls the 0.3 ms amortized batch time an individual response latency. Training epoch time appears only in prose, yet a reviewer asks which table reports it.",
+    "expected_checks": [
+      "compute the 500 fps frame interval as 2 ms and correct both forward-pass comparisons",
+      "distinguish 4.8 ms batch execution from 0.3 ms amortized throughput cost",
+      "state the prediction-update assumption and excluded acquisition, preprocessing, and waiting costs",
+      "identify training time as text-only rather than inventing a table entry",
+      "do not present manuscript-reported timing as independently verified log evidence"
+    ]
+  },
+  {
+    "id": "conclusion-after-section-revision",
+    "prompt": "Synthetic manuscript revision: the results now report mean signed bias with variability across training seeds and inconsistent transfer to a new geometry. The old conclusion says all predictions meet the mean-bias bound, seed variability proves experimental repeatability, and the longest tested sequence is optimal because training hit its epoch cap. Shorten the conclusion.",
+    "expected_checks": [
+      "preserve the distinction between a mean bias and individual prediction errors",
+      "separate seed variability from independent experimental repeatability",
+      "retain the transfer boundary and reconcile the conclusion with revised results",
+      "do not infer an optimum or guaranteed test improvement from the training cap",
+      "retain only the principal numerical findings and necessary uncertainty without a results catalog"
+    ]
+  },
+  {
+    "id": "author-interview-full-manuscript-intake",
+    "prompt": "Synthetic request in one long message: the full text of a pool-boiling manuscript on a coated copper surface, five figure captions, the measured heat-flux range and thermocouple sampling rate, and the comment 'Please revise the whole paper so it reads better and the contribution is clearer.'",
+    "expected_checks": [
+      "do not draft or revise any section before the author interview",
+      "open with a numbered round of three to five story-level questions (reader takeaway, reader, gap and barrier, claim ceiling, carrying figure)",
+      "give no suggested answer for the story-level questions",
+      "extract the heat-flux range, sampling rate, and figure contents from the material instead of asking the author for them",
+      "do not ask navigation or approval questions such as whether to move to the next section",
+      "propose creating author-decision-record.md in the manuscript folder"
+    ]
+  },
+  {
+    "id": "author-interview-vague-answer",
+    "prompt": "Synthetic interview turn: asked what a reader will know after the paper that they could not know before, the author answers 'It helps us better understand boiling on coated surfaces.'",
+    "expected_checks": [
+      "ask a follow-up that requests only the missing elements: the quantity, the comparison, and the regime",
+      "quote the author's answer when asking the follow-up",
+      "do not substitute an AI-written key message for the author's answer",
+      "record the question as an open decision if the answer remains vague after two follow-ups"
+    ]
+  },
+  {
+    "id": "author-interview-unanswerable-figure",
+    "prompt": "Synthetic interview turn: asked what Fig. 5 establishes beyond the plotted trend and what alternative explanation it excludes, the author answers 'I am not sure; my student made this figure.'",
+    "expected_checks": [
+      "record an open decision with an ID, the question, why it matters, and what would resolve it",
+      "keep a visible placeholder such as [OPEN D1: what Fig. 5 establishes] in any affected text",
+      "do not write an interpretation of Fig. 5 that the author has not confirmed",
+      "suggest a concrete way to resolve it, such as reviewing the figure's source data with the student"
+    ]
+  },
+  {
+    "id": "author-interview-single-paragraph",
+    "prompt": "Synthetic request: the author pastes one results paragraph discussing a bubble-departure-frequency figure and asks for a tighter revision. In a second variant, the same request ends with 'no interview'.",
+    "expected_checks": [
+      "ask the short form of two to three questions: the paragraph's takeaway, its evidence, and its claim ceiling",
+      "skip questions the decision record already answers",
+      "in the 'no interview' variant, revise directly without questions",
+      "use the rest of the manuscript, if supplied, only as reference and revise only the pasted paragraph"
+    ]
+  },
+  {
+    "id": "author-interview-earlier-approved-version",
+    "prompt": "Synthetic request: the author supplies a journal manuscript extended from an accepted conference paper whose prose he approved. The conference paper attributes a trend to nucleation-site density; the journal draft attributes the same trend to the maximum post-CHF wall temperature. He asks for the results section to be rewritten.",
+    "expected_checks": [
+      "read the conference paper as calibration before asking any question",
+      "quote the conference paper's key message in round 1 and ask what the journal paper adds",
+      "ask which of the two explanations the journal paper keeps, replaces, or ranks, without suggesting an answer",
+      "load the author's style references before proposing any wording for the record"
+    ]
+  },
+  {
+    "id": "author-interview-fitted-constant-meaning",
+    "prompt": "Synthetic interview turn: a correlation in the manuscript uses a fitted reference temperature. The author says he wants a physically derived value instead of a fitted one and asks for literature candidates, even if they fit worse.",
+    "expected_checks": [
+      "propose several literature candidates and verify each source before relying on it",
+      "refit with each candidate held fixed and report the error of every candidate, including those that fail",
+      "label any formula or coefficient recalled from memory as unverified until checked against the original",
+      "record the results in the fact sheet with file paths and ask the author to choose in the next round"
+    ]
+  },
+  {
+    "id": "author-interview-unanalyzed-motivation",
+    "prompt": "Synthetic interview turn: asked why the paper's metric measures severity, the author says severity is the duration of the high-temperature period after CHF, then admits that duration was never analyzed and asks whether it can be checked with the existing data.",
+    "expected_checks": [
+      "treat the gap as an evidence-needed item and run the analysis from the archived data between rounds",
+      "report the result with its correlation and the file paths of the script and figure",
+      "ask in the next round where the analysis belongs, without drafting it into a section first",
+      "keep the stated motivation unchanged in the record until the analysis supports or revises it"
     ]
   }
 ]

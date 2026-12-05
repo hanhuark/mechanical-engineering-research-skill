@@ -28,6 +28,8 @@ For multi-plot figures, assign one unique subfigure label to every plot. Place l
 
 Write captions as complete, descriptive prose. State the measured or calculated quantities, operating conditions, subfigure mapping, line or marker conventions, uncertainty treatment, and important data-reduction choices needed to interpret the figure. Avoid terse fragments and constructions such as "Panel (a) shows." Refer to subfigures with `(a)`, `(b)`, and so forth inside the caption without calling them panels.
 
+Keep the caption to what the figure is, not to what it shows. Results, interpretation, and the justification for a plotting or design choice belong in the section that argues from them; a caption that carries them duplicates that section, and the two copies drift apart under revision. Do not restate a value already printed on the figure. Retain the qualification that bounds what the figure supports, because evidence class travels with the claim: when a finding moves into the text, its bound moves with it, and a caption that names the protocol or calibration a dataset came from is still describing the figure. When a caption has to lose a finding, confirm the owning section already states it, move it if not, and then delete it from the caption rather than keeping both.
+
 Use publication-facing condition labels in figures and legends rather than unexplained internal case identifiers. Label literature datasets with source-specific author-year identifiers when multiple sources are plotted; do not collapse them into a generic "literature" series.
 
 Represent uncertainty only when its statistical meaning and relation to the plotted data are clear. Do not add a generic corner error bar or a label such as "max, k=2 uncertainty" unless the author requests that convention and the caption defines the quantity, coverage factor, and applicability. Prefer point-specific bars, bands, or a clearly explained representative indicator.
@@ -49,6 +51,17 @@ For Word/PDF:
 - render every page or a complete contact sheet;
 - check page count, headers/footers, broken glyphs, equations, cross-references, tracked changes/comments, metadata, and blank or clipped pages;
 - scan for placeholders, prompts, revision residue, and hidden instructions.
+
+## Default Word Format
+
+When creating or reformatting a Word document and no journal, sponsor, institutional, or user-supplied template controls the format, use the following default:
+
+- Times New Roman, 11 pt;
+- black text;
+- single line spacing; and
+- Word's Normal margins: 1 in (2.54 cm) on all sides.
+
+Treat this as the default document style, not as permission to override a supplied template or a target venue's requirements. Preserve deliberate exceptions needed for equations, figures, tables, captions, headers, footers, or accessibility.
 
 For spreadsheets:
 
