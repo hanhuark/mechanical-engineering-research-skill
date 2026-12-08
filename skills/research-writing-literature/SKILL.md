@@ -21,7 +21,7 @@ Before a substantial draft or structural revision, identify the reader, the deci
 - For equation explanations, claim-evidence checks, methods completeness, and figure or equation narratives, read `references/technical-argument-audit.md` before a final prose-only pass.
 - For a clarity pass focused on reader understanding rather than formulaic compression, read `references/technical-prose-clarity.md`.
 - When matching the calibrated research style and its evidence boundaries, read `references/han-hu-research-style.md`.
-- For a final pass against formulaic AI-like drafting habits, read `references/anti-formulaic-writing.md`.
+- For a final claim-preserving pass against formulaic AI-like drafting habits, read `references/anti-formulaic-writing.md`.
 
 ## Introduction And Background
 
