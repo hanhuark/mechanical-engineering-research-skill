@@ -47,6 +47,20 @@ Want the fastest path? Start with [`QUICKSTART.md`](QUICKSTART.md).
 
 The plugin assists reasoning and workflow; it does not replace the investigator's scientific judgment, source verification, authorship responsibility, or data-rights obligations.
 
+## Companion Skills
+
+This plugin is designed as the thermal-fluid domain layer in a larger research
+toolkit. It can pair with specialized external skill libraries for a capability
+such as package-specific scientific computing, academic workflow orchestration,
+long-running reproducible execution, or AI/ML engineering. It does not bundle
+or automatically install third-party skills.
+
+See [Companion Skill Ecosystem](docs/COMPANION-SKILLS.md) for the curated
+capability map, practical combinations, and installation, licensing, security,
+and confidentiality boundaries. The short version: use an external workflow as
+an optional scaffold or implementation guide, and keep this suite responsible
+for mechanical meaning, evidence, validity, and final technical claims.
+
 ## Two-Minute Demo
 
 Paste a prompt like this after installing the skill:

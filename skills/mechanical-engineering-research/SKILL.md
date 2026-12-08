@@ -66,6 +66,7 @@ Read only the references needed for the task.
 | Task | Read |
 | --- | --- |
 | Research brief or trade study | [brief-template.md](references/brief-template.md) |
+| Request to use, compare, install, or combine external research skill libraries | [companion-skills.md](references/companion-skills.md) |
 | End-to-end manuscript, review, proposal, thesis chapter, or major revision | [research-workflow-and-revision.md](references/research-workflow-and-revision.md) |
 | AI-assisted manuscript, proposal, report, review, or response; author interview before drafting | [author-guided-ai-writing.md](references/author-guided-ai-writing.md), [author-interview-question-bank.md](references/author-interview-question-bank.md) |
 | Technical analysis, DOE, plotting, or results discussion | [technical-writing-analysis.md](references/technical-writing-analysis.md) |
