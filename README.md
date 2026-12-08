@@ -29,6 +29,9 @@ The suite keeps task-specific instructions small and discoverable while retainin
 [![Codex Plugin](https://img.shields.io/badge/Codex-Plugin-blue?style=for-the-badge)](.codex-plugin/plugin.json)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Plugin-purple?style=for-the-badge)](.claude-plugin/plugin.json)
 [![Google Antigravity](https://img.shields.io/badge/Google%20Antigravity-Agent%20Skill-4285F4?style=for-the-badge)](docs/ANTIGRAVITY.md)
+[![Cursor](https://img.shields.io/badge/Cursor-Agent%20Skill-111111?style=for-the-badge)](docs/HARNESS_COMPATIBILITY.md)
+[![OpenCode](https://img.shields.io/badge/OpenCode-Agent%20Skill-4F46E5?style=for-the-badge)](docs/HARNESS_COMPATIBILITY.md)
+[![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-Compatible-24292F?style=for-the-badge)](docs/HARNESS_COMPATIBILITY.md)
 [![Skill](https://img.shields.io/badge/Codex-Skill-teal?style=for-the-badge)](skills/mechanical-engineering-research/SKILL.md)
 [![Domain](https://img.shields.io/badge/Domain-Thermal--Fluids-orange?style=for-the-badge)](#what-it-catches)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
@@ -212,21 +215,32 @@ Antigravity discovers the skill automatically. Use a thermal-fluid research prom
 /mechanical-engineering-research
 ```
 
-For an existing project, copy the canonical bundle in
-[`skills/mechanical-engineering-research/`](skills/mechanical-engineering-research/)
-to `.agents/skills/mechanical-engineering-research/`. See
+For an existing project, copy the full canonical suite in [`skills/`](skills/)
+to `.agents/skills/`. See
 [Google Antigravity installation and remote-session guidance](docs/ANTIGRAVITY.md)
 for project, global, and remote installations.
 
-### Other Agent Harnesses
+### Cursor
 
-The research guidance has one canonical source in
-[`skills/mechanical-engineering-research/`](skills/mechanical-engineering-research/).
-Codex, Claude Code, and Google Antigravity have native discovery adapters.
-For another harness, prefer its repository-instruction mechanism and point it
-to the canonical bundle rather than copying or rewriting the technical
-guidance. This preserves one update path for engineering rigor, writing style,
-references, templates, and validation.
+Open this repository as a Cursor workspace. Cursor discovers the native skill
+adapters under [`.cursor/skills/`](.cursor/skills/) in Agent mode. Invoke a
+relevant skill from the slash-command menu, or let Cursor select it from your
+thermal-fluid research request.
+
+### OpenCode
+
+OpenCode discovers the existing [`.agents/skills/`](.agents/skills/) adapters.
+Open this repository as a workspace and explicitly select a skill when useful,
+for example `@thermal-fluid-analysis` or `@research-writing-literature`.
+
+### GitHub Copilot
+
+Copilot is compatible through repository instructions and custom agents, rather
+than through a separate copy of the skill suite. In a research project that
+contains this suite, use a short `.github/copilot-instructions.md` file to
+route Copilot to the relevant canonical skill. See
+[Agent Harness Compatibility](docs/HARNESS_COMPATIBILITY.md) for a safe
+template and installation guidance.
 
 ## Use With Generic Academic Workflows
 

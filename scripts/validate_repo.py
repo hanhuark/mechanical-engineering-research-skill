@@ -132,6 +132,7 @@ def validate_docs() -> None:
         "examples/showcase/README.md",
         "docs/GITHUB_TOPICS.md",
         "docs/ANTIGRAVITY.md",
+        "docs/HARNESS_COMPATIBILITY.md",
         ".agents/skills/mechanical-engineering-research/SKILL.md",
     ]:
         require_file(required)
@@ -296,20 +297,24 @@ def validate_reference_copies() -> None:
              "Run python scripts/sync_reference_copies.py")
 
 
-def validate_antigravity_adapter() -> None:
-    adapter = require_file(
-        ".agents/skills/mechanical-engineering-research/SKILL.md"
-    ).read_text(encoding="utf-8")
-    if not adapter.startswith("---\n"):
-        fail("Antigravity adapter missing frontmatter")
-    for required in [
-        "name: mechanical-engineering-research",
-        "description:",
-        "../../../skills/mechanical-engineering-research/SKILL.md",
-        "canonical skill",
-    ]:
-        if required not in adapter:
-            fail(f"Antigravity adapter missing required content: {required}")
+def validate_harness_adapters() -> None:
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from sync_harness_adapters import adapter_text, parse_skill
+
+    for source in sorted((ROOT / "skills").glob("*/SKILL.md")):
+        name, description, title = parse_skill(source)
+        for harness, directory in [
+            ("Google Antigravity", ".agents/skills"),
+            ("Cursor", ".cursor/skills"),
+        ]:
+            adapter_path = require_file(f"{directory}/{name}/SKILL.md")
+            expected = adapter_text(harness, name, description, title)
+            actual = adapter_path.read_text(encoding="utf-8")
+            if actual != expected:
+                fail(
+                    f"{adapter_path.relative_to(ROOT)} is stale. "
+                    "Run python scripts/sync_harness_adapters.py"
+                )
 
 
 def main() -> int:
@@ -318,7 +323,7 @@ def main() -> int:
     validate_commands()
     validate_eval_fixtures()
     validate_skill_resources()
-    validate_antigravity_adapter()
+    validate_harness_adapters()
     validate_markdown_links()
     validate_reference_copies()
     print("Repository validation passed.")

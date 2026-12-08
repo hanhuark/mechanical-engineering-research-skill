@@ -6,6 +6,8 @@ All notable changes to the Thermal-Fluid Research Workflow Plugin are documented
 
 ### Added
 
+- Added thin native adapters for every canonical skill under `.agents/skills/` and `.cursor/skills/`, plus a generator that keeps them synchronized without copying research guidance.
+- Added compatibility and installation guidance for Cursor, OpenCode, and GitHub Copilot in [`docs/HARNESS_COMPATIBILITY.md`](docs/HARNESS_COMPATIBILITY.md).
 - Added a native Google Antigravity skill entrypoint at `.agents/skills/mechanical-engineering-research/` and installation guidance for repository, project, global, and remote-agent use in [`docs/ANTIGRAVITY.md`](docs/ANTIGRAVITY.md).
 - Added a proposal budget and budget-justification reference that builds the budget from sponsor rules and the institution's current workbook, states a source and effective date for every rate, separates participant support and workshop costs, confirms the subaward indirect-cost threshold, and reconciles the justification with the workbook and the narrative.
 - Added an author-guided AI writing workflow that turns pre-draft scientific guidance and post-draft human review into a repeatable story brief, claim-evidence map, reader-recovery review, and revision sequence.
