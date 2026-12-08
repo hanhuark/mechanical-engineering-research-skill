@@ -259,6 +259,21 @@ to `.agents/skills/`. See
 [Google Antigravity installation and remote-session guidance](docs/ANTIGRAVITY.md)
 for project, global, and remote installations.
 
+### Gemini CLI
+
+Gemini CLI recognizes the existing neutral Agent Skills adapters under
+[.agents/skills](.agents/skills/). Open this repository as a workspace, reload
+skills after an update, and select the relevant thermal-fluid skill when the
+task requires it. See [Agent Harness Compatibility](docs/HARNESS_COMPATIBILITY.md)
+for global installation guidance.
+
+### MorphMind
+
+MorphMind uses uploaded skills attached to individual specialists. Download and
+upload the compact [thermal-fluid research specialist](integrations/morphmind/ME_RESEARCH_MORPHMIND_SKILL.md).
+See [MorphMind integration guidance](docs/MORPHMIND.md) for setup, authorized
+project context, and step-review recommendations.
+
 ### Cursor
 
 Open this repository as a Cursor workspace. Cursor discovers the native skill
