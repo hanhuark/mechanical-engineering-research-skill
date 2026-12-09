@@ -2,7 +2,19 @@
 
 Use this workflow when an author wants AI assistance for a manuscript, proposal, report, review, or response without surrendering the scientific narrative to generic drafting. It standardizes the author decisions that matter most before and after AI generation. It is appropriate for authors who know their work well but have limited formal writing training.
 
-The workflow starts with an author interview. The quality of the result therefore depends on the author's understanding of the work: an author who can state the key message, the claim ceiling, and what each figure establishes gets a draft built on those decisions, and an author who cannot sees exactly which decisions are still open instead of receiving fluent prose that hides them.
+This is the full interactive route, not the default for every request to
+improve an existing document. First use manuscript-intake-and-defaults.md for a
+plain request. Activate this route when the author explicitly asks to be
+interviewed or grilled, requests a new draft or major structural revision, or
+when the initial audit shows that the story, contribution, evidence, or claim
+boundary cannot be recovered from the supplied material.
+
+When activated, the workflow starts with an author interview. The quality of
+the result therefore depends on the author's understanding of the work: an
+author who can state the key message, the claim ceiling, and what each figure
+establishes gets a draft built on those decisions, and an author who cannot
+sees exactly which decisions are still open instead of receiving fluent prose
+that hides them.
 
 This is a writing-quality workflow, not an AI-authorship detector. It does not prove that a text was written by a person or a model, and it does not replace source checking, scientific judgment, or author responsibility.
 

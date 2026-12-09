@@ -64,7 +64,32 @@ and confidentiality boundaries. The short version: use an external workflow as
 an optional scaffold or implementation guide, and keep this suite responsible
 for mechanical meaning, evidence, validity, and final technical claims.
 
-## Two-Minute Demo
+## Writing-First Demo
+
+Most users do not need to name a mode. A plain request is enough:
+
+> Improve the manuscript at C:\Research\Draft\paper.docx using the
+> mechanical-engineering-research skill. Make the language professional and
+> clear, remove AI-style writing, and check for inconsistencies.
+
+The skill first inspects the document and runs a compact manuscript audit. It
+then directly revises safe issues: paragraph flow, terminology, redundant
+language, undefined labels, reader clarity, citation placement, and formulaic
+AI-style patterns. It preserves equations, numbers, units, figures, citations,
+and the document's scientific position.
+
+It does not launch every specialist workflow or begin a long interview by
+default. It asks a small set of focused author questions only if the revision
+depends on a missing contribution, competing physical explanation, unsupported
+claim, unclear figure takeaway, or major story decision. An explicit request to
+"interview me" or "grill me" activates the full author-guided decision record.
+
+The typical deliverable is a revised copy, a short audit separating direct
+edits from author decisions, and a verification note. Use
+[me-improve-manuscript](commands/me-improve-manuscript.md) when a named
+entrypoint is useful.
+
+## Engineering Claim Review
 
 Paste a prompt like this after installing the skill:
 

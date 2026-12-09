@@ -24,6 +24,13 @@ For a substantial manuscript, review article, proposal, thesis chapter, or major
 
 When AI will draft or substantially revise research writing, use [author-guided-ai-writing.md](references/author-guided-ai-writing.md) to retain author control of the scientific story before drafting and at the revision decision gate. It interviews the author in rounds before drafting, keeps an author decision record, and drafts one unit at a time from that record, without treating style as evidence of authorship.
 
+For a plain-language request to improve a manuscript, proposal, report, or
+review, first read [manuscript-intake-and-defaults.md](references/manuscript-intake-and-defaults.md).
+Use its adaptive route: audit and directly revise safe editorial issues, then
+ask focused author questions only when a story, claim, evidence, or structural
+decision cannot be made from the supplied material. Do not load every skill or
+start a full interview by default.
+
 ## Core Workflow
 
 1. Define the engineering decision or research question.
@@ -66,6 +73,7 @@ Read only the references needed for the task.
 | Task | Read |
 | --- | --- |
 | Research brief or trade study | [brief-template.md](references/brief-template.md) |
+| Plain-language request to improve a manuscript, proposal, report, or review | [manuscript-intake-and-defaults.md](references/manuscript-intake-and-defaults.md) |
 | Request to use, compare, install, or combine external research skill libraries | [companion-skills.md](references/companion-skills.md) |
 | End-to-end manuscript, review, proposal, thesis chapter, or major revision | [research-workflow-and-revision.md](references/research-workflow-and-revision.md) |
 | AI-assisted manuscript, proposal, report, review, or response; author interview before drafting | [author-guided-ai-writing.md](references/author-guided-ai-writing.md), [author-interview-question-bank.md](references/author-interview-question-bank.md) |

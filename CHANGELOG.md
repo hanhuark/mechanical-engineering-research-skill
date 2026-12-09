@@ -6,6 +6,12 @@ All notable changes to the Thermal-Fluid Research Workflow Plugin are documented
 
 ### Added
 
+- Added an adaptive manuscript-improvement route and a plain-language command
+  for manuscripts, proposals, reports, and reviews. It audits first, directly
+  revises safe editorial issues, and asks focused author questions only for
+  story, claim, evidence, or structural decisions. The README now leads with a
+  writing-first demo.
+
 - Added thin native adapters for every canonical skill under `.agents/skills/` and `.cursor/skills/`, plus a generator that keeps them synchronized without copying research guidance.
 - Added compatibility and installation guidance for Cursor, OpenCode, and GitHub Copilot in [`docs/HARNESS_COMPATIBILITY.md`](docs/HARNESS_COMPATIBILITY.md).
 - Added a curated companion-skill ecosystem guide for Scientific Agent Skills,
