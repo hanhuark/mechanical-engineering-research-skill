@@ -1,6 +1,6 @@
 # Author Interview Case Study: One Results Section, Eight Rounds
 
-This record follows the author interview in `author-guided-ai-writing.md` through its first live use, on the results section of an unpublished journal manuscript in pool boiling. The manuscript extended an accepted conference paper whose prose the author had approved. The section discussed one figure, and an AI agent had drafted its prose. The author judged the draft accurate but hard to read: it carried trivial detail, internal case identifiers, defensive qualifications, and no clear message.
+This record follows the author interview in [`author-guided-ai-writing.md`](https://github.com/hanhuark/technical-research-writing-skills/blob/main/skills/technical-research-writing/references/author-guided-ai-writing.md) (writing plugin) through its first live use, on the results section of an unpublished journal manuscript in pool boiling. The manuscript extended an accepted conference paper whose prose the author had approved. The section discussed one figure, and an AI agent had drafted its prose. The author judged the draft accurate but hard to read: it carried trivial detail, internal case identifiers, defensive qualifications, and no clear message.
 
 The record keeps the process and omits the data, the findings, and anything that identifies the study. It is a process example, not a result.
 
