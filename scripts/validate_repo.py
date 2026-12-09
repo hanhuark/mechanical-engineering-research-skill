@@ -61,8 +61,16 @@ def validate_manifests() -> None:
 def validate_commands() -> None:
     command_dir = require_dir("commands")
     commands = sorted(command_dir.glob("*.md"))
-    if len(commands) < 14:
-        fail("expected at least 14 command prompts")
+    if len(commands) < 8:
+        fail("expected at least 8 command prompts")
+    writing_commands = {
+        "me-author-guided-writing", "me-figure-discussion", "me-improve-manuscript",
+        "me-lit-matrix", "me-lit-review", "me-proposal", "me-proposal-aims",
+        "me-write-section", "reviewer-author-loop",
+    }
+    for command in commands:
+        if command.stem in writing_commands:
+            fail(f"{command.relative_to(ROOT)} duplicates a command owned by technical-research-writing-skills")
 
     for command in commands:
         text = command.read_text(encoding="utf-8")
@@ -234,15 +242,6 @@ def validate_skill_resources() -> None:
             "Analysis requests between rounds",
             "Run the prose metrics on every unit draft",
         ],
-        "skills/research-writing-literature/SKILL.md": [
-            "interview me",
-            "author-interview-question-bank.md",
-        ],
-        "commands/me-author-guided-writing.md": [
-            "Do not construct the author's answers",
-            "author-decision-record.md",
-            "consistency pass",
-        ],
         "skills/mechanical-engineering-research/references/author-interview-question-bank.md": [
             "A complete answer is specific, comparative, bounded, and traceable",
             "Round 1: Story",
@@ -257,14 +256,14 @@ def validate_skill_resources() -> None:
 
     focused_skills = {
         "thermal-fluid-analysis": "Analyze thermal-fluid engineering systems",
-        "research-writing-literature": "Write and revise rigorous research narratives",
-        "research-proposal-development": "Develop research proposals",
         "research-data-analysis": "Design and analyze engineering experiments or simulations",
         "research-slide-design": "Design clean, graphics-first technical presentations",
-        "research-mentor-review": "Provide constructive, evidence-based research mentoring feedback",
-        "reviewer-author-loop": "Iterative manuscript improvement workflow",
         "research-schematic-design": "Create publication-quality, editable scientific and engineering schematics",
     }
+    for skill_name in ["research-writing-literature", "research-proposal-development",
+                       "reviewer-author-loop", "research-mentor-review"]:
+        if (ROOT / "skills" / skill_name).exists():
+            fail(f"skills/{skill_name} duplicates a skill owned by technical-research-writing-skills")
     for skill_name, expected_description in focused_skills.items():
         skill_path = f"skills/{skill_name}/SKILL.md"
         focused_text = require_file(skill_path).read_text(encoding="utf-8")
@@ -273,10 +272,8 @@ def validate_skill_resources() -> None:
         if expected_description not in focused_text:
             fail(f"{skill_path} is missing its focused purpose")
 
-    require_file("skills/research-writing-literature/references/anti-formulaic-writing.md")
     require_file("skills/mechanical-engineering-research/references/research-workflow-and-revision.md")
     require_file("skills/mechanical-engineering-research/references/budget-and-justification.md")
-    require_file("skills/research-proposal-development/references/budget-and-justification.md")
     for required in [
         "skills/research-schematic-design/references/schematic-brief.md",
         "skills/research-schematic-design/references/schematic-workflow.md",

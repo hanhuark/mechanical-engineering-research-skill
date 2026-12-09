@@ -4,6 +4,18 @@ All notable changes to the Thermal-Fluid Research Workflow Plugin are documented
 
 ## Unreleased
 
+### Changed
+
+- Moved the writing skills (`research-writing-literature`, `research-proposal-development`,
+  `reviewer-author-loop`, `research-mentor-review`) and the writing commands
+  (`me-improve-manuscript`, `me-author-guided-writing`, `me-write-section`,
+  `me-figure-discussion`, `me-lit-review`, `me-lit-matrix`, `me-proposal`,
+  `me-proposal-aims`, `reviewer-author-loop`, `me-han-hu-draft`, `me-han-hu-revise`)
+  to the companion [Technical Research Writing Skills](https://github.com/hanhuark/technical-research-writing-skills)
+  plugin, which now owns them. Han Hu manuscript mode is available there as
+  `trw-han-hu-draft` and `trw-han-hu-revise`. The two plugins share no skill or
+  command names, and the validator rejects reintroducing the moved names.
+
 ### Added
 
 - Moved platform and discovery badges beneath the README positioning statement,

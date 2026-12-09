@@ -11,7 +11,7 @@ git clone https://github.com/hanhuark/mechanical-engineering-research-skill.git
 cd mechanical-engineering-research-skill
 ```
 
-Antigravity discovers repository skills under `.agents/skills/`. A relevant skill can then be selected automatically from a prompt or invoked explicitly, for example as `/mechanical-engineering-research` or `/research-writing-literature`.
+Antigravity discovers repository skills under `.agents/skills/`. A relevant skill can then be selected automatically from a prompt or invoked explicitly, for example as `/mechanical-engineering-research` or `/thermal-fluid-analysis`.
 
 This method is the best choice for contributors and users who want the repository's commands, examples, documentation, and later updates together.
 
