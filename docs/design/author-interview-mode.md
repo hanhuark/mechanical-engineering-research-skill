@@ -58,6 +58,8 @@ Drafting rules:
 
 ## 4. Files and tests
 
+The two references listed first moved to technical-research-writing-skills, under `skills/technical-research-writing/references/`, in v0.5.0.
+
 - `skills/mechanical-engineering-research/references/author-guided-ai-writing.md`: interview protocol, drafting rules, decision record, short-form depth.
 - `skills/mechanical-engineering-research/references/author-interview-question-bank.md` (new): question bank.
 - `skills/mechanical-engineering-research/assets/templates/author-decision-record.md` (new): blank template, required by `scripts/validate_repo.py`.

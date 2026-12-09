@@ -43,8 +43,9 @@ its behavior have been reviewed.
 Use **Academic Research Skills** as the workflow scaffold, then apply
 mechanical-engineering-research to the claim-evidence map, literature
 synthesis, methods, results, figures, and final engineering audit. Use the
-local author-guided writing and anti-formulaic references for the final
-reader-first revision.
+author-guided writing and anti-formulaic references in the companion
+[Technical Research Writing Skills](https://github.com/hanhuark/technical-research-writing-skills)
+plugin for the final reader-first revision.
 
 ### AI/ML method for thermal systems
 

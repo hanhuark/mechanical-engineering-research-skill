@@ -9,7 +9,26 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = "0.4.0"
+VERSION = "0.5.0"
+
+# Writing references owned by technical-research-writing-skills since v0.5.0.
+# Neither the coordinator nor a focused sub-skill may carry a copy again.
+WRITING_REFERENCES = {
+    "anti-formulaic-writing.md",
+    "author-guided-ai-writing.md",
+    "author-interview-question-bank.md",
+    "budget-and-justification.md",
+    "citation-integrity.md",
+    "dataset-software-review.md",
+    "han-hu-research-style.md",
+    "han-hu-style-calibration-protocol.md",
+    "literature-review.md",
+    "manuscript-intake-and-defaults.md",
+    "manuscript-revision-submission.md",
+    "paper-writing-style.md",
+    "proposal-development.md",
+    "review-article-workflow.md",
+}
 
 
 def fail(message: str) -> None:
@@ -185,67 +204,17 @@ def validate_skill_resources() -> None:
             "Use the selected candidate as the visual source",
             "SHA-256",
         ],
-        "skills/mechanical-engineering-research/references/paper-writing-style.md": [
-            "Paragraph And Sentence Construction",
-            "Do not use the word \"panel\" in manuscript text or captions",
-            "Avoid one-sentence paragraphs",
-        ],
-        "skills/mechanical-engineering-research/references/anti-formulaic-writing.md": [
-            "Use quantitative results selectively",
-            "Term Legitimacy",
-            "Vague And Repeated Terms",
-            "Reader Focus And Modifier Load",
-            "Avoid unspaced em dashes in technical prose",
-            "which leaves",
-            "not a zero count",
-        ],
         "skills/mechanical-engineering-research/references/scientific-figure-and-artifact-qa.md": [
             "Write captions as complete, descriptive prose",
             "Default Word Format",
             "Times New Roman, 11 pt",
             "max, k=2 uncertainty",
         ],
-        "skills/mechanical-engineering-research/references/han-hu-research-style.md": [
-            "Patterns From Author Revisions Of AI Drafts",
-            "End the abstract on the strongest physical finding",
-            "Write the conclusion as one connected paragraph",
-            "measured on prose only",
-            "Use Arial for all figure text",
-            "Refer to subfigures as `Fig. 6a`",
-            "Do not treat combining datasets, building a map, or running a model as the innovation by itself",
-        ],
-        "skills/mechanical-engineering-research/references/han-hu-style-calibration-protocol.md": [
-            "Retrieve two to four corpus entries",
-            "Do not present a Codex-generated revision as a Han Hu author edit",
-        ],
-        "skills/mechanical-engineering-research/references/manuscript-revision-submission.md": [
-            "Do not substitute a passive limitation statement",
-            "Recommend the substantive response",
-            "private revision roadmap",
-        ],
         "skills/mechanical-engineering-research/references/research-workflow-and-revision.md": [
             "Seven Stages",
             "Build The Evidence Map",
             "revision roadmap",
             "Minimal Handoff Record",
-        ],
-        "skills/mechanical-engineering-research/references/author-guided-ai-writing.md": [
-            "## 1. Interview the author",
-            "Story-level questions carry no suggested answer",
-            "Facts are the AI's job; decisions are the author's",
-            "at most two follow-ups",
-            "[OPEN",
-            "author-decision-record.md",
-            "one unit as the task",
-            "Load the author's style references before proposing any wording",
-            "earlier version the author approved",
-            "Analysis requests between rounds",
-            "Run the prose metrics on every unit draft",
-        ],
-        "skills/mechanical-engineering-research/references/author-interview-question-bank.md": [
-            "A complete answer is specific, comparative, bounded, and traceable",
-            "Round 1: Story",
-            "does not establish",
         ],
     }
     for path, required_phrases in style_files.items():
@@ -273,7 +242,6 @@ def validate_skill_resources() -> None:
             fail(f"{skill_path} is missing its focused purpose")
 
     require_file("skills/mechanical-engineering-research/references/research-workflow-and-revision.md")
-    require_file("skills/mechanical-engineering-research/references/budget-and-justification.md")
     for required in [
         "skills/research-schematic-design/references/schematic-brief.md",
         "skills/research-schematic-design/references/schematic-workflow.md",
@@ -281,6 +249,14 @@ def validate_skill_resources() -> None:
         "skills/research-schematic-design/assets/templates/schematic-brief.yaml",
     ]:
         require_file(required)
+
+
+def validate_writing_references_absent() -> None:
+    """Reject a writing reference that moved to technical-research-writing-skills."""
+    for path in sorted((ROOT / "skills").glob("*/references/*")):
+        if path.name in WRITING_REFERENCES:
+            fail(f"{path.relative_to(ROOT).as_posix()} duplicates a writing reference owned by "
+                 "technical-research-writing-skills; link to it there instead")
 
 
 def validate_reference_copies() -> None:
@@ -322,6 +298,7 @@ def main() -> int:
     validate_skill_resources()
     validate_harness_adapters()
     validate_markdown_links()
+    validate_writing_references_absent()
     validate_reference_copies()
     print("Repository validation passed.")
     return 0

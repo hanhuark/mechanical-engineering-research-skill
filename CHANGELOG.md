@@ -2,9 +2,14 @@
 
 All notable changes to the Thermal-Fluid Research Workflow Plugin are documented here.
 
-## Unreleased
+## v0.5.0 - 2026-12-09
 
-### Changed
+### Breaking
+
+This release removes skills, commands, and references from this plugin. A setup
+that used them from here must also install the companion
+[Technical Research Writing Skills](https://github.com/hanhuark/technical-research-writing-skills)
+plugin.
 
 - Moved the writing skills (`research-writing-literature`, `research-proposal-development`,
   `reviewer-author-loop`, `research-mentor-review`) and the writing commands
@@ -15,6 +20,18 @@ All notable changes to the Thermal-Fluid Research Workflow Plugin are documented
   plugin, which now owns them. Han Hu manuscript mode is available there as
   `trw-han-hu-draft` and `trw-han-hu-revise`. The two plugins share no skill or
   command names, and the validator rejects reintroducing the moved names.
+- Removed the coordinator's copies of the writing references that the writing
+  plugin now owns: `anti-formulaic-writing.md`, `author-guided-ai-writing.md`,
+  `author-interview-question-bank.md`, `budget-and-justification.md`,
+  `citation-integrity.md`, `dataset-software-review.md`, `han-hu-research-style.md`,
+  `han-hu-style-calibration-protocol.md`, `literature-review.md`,
+  `manuscript-intake-and-defaults.md`, `manuscript-revision-submission.md`,
+  `paper-writing-style.md`, `proposal-development.md`, and `review-article-workflow.md`.
+  The writing plugin carries each one unchanged or with later edits. The
+  coordinator router, README, and docs now link to those copies, and the
+  validator rejects a copy of any of them under `skills/*/references/`.
+  `technical-writing-analysis.md` stays, because `research-data-analysis` uses
+  its data-analysis, baseline-case, DOE, and plotting guidance.
 
 ### Added
 
