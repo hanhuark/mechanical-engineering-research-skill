@@ -96,7 +96,7 @@ claude --plugin-dir ./mechanical-engineering-research-skill
 /thermal-fluid-research-workflow:me-cfd-review
 /thermal-fluid-research-workflow:me-correlation-check
 /thermal-fluid-research-workflow:me-experiment-plan
-/thermal-fluid-research-workflow:me-figure-discussion
+/thermal-fluid-research-workflow:me-build-schematic
 ```
 
 ## 工作流命令
@@ -106,10 +106,9 @@ claude --plugin-dir ./mechanical-engineering-research-skill
 | [`me-correlation-check.md`](commands/me-correlation-check.md) | 檢查方程、關聯式和無因次數是否在適用範圍內。 |
 | [`me-cfd-review.md`](commands/me-cfd-review.md) | 審查 CFD 設定、網格、壁面處理、收斂、驗證和結論強度。 |
 | [`me-experiment-plan.md`](commands/me-experiment-plan.md) | 規劃感測器、校正、不確定度、重複性、熱損失修正和安全檢查。 |
-| [`me-lit-matrix.md`](commands/me-lit-matrix.md) | 建立按機理組織的文獻矩陣。 |
-| [`me-figure-discussion.md`](commands/me-figure-discussion.md) | 將圖表結果改寫為有物理解釋的討論。 |
-| [`me-proposal-aims.md`](commands/me-proposal-aims.md) | 將研究計畫目標改寫為可評審的技術目標。 |
 | [`me-code-sanity.md`](commands/me-code-sanity.md) | 審查研究程式中的單位、可重現性、資料洩漏和物理 sanity check。 |
+
+寫作類技能與命令（文獻回顧與文獻矩陣、圖表討論、研究計畫、審稿與修改循環、導師回饋、作者訪談式寫作）已移至配套外掛 [Technical Research Writing Skills](https://github.com/hanhuark/technical-research-writing-skills)。兩個外掛可同時安裝，技能與命令名稱互不重複。
 
 ## 示例
 

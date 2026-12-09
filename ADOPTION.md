@@ -16,11 +16,13 @@ Use one skill for one recurring activity before rolling it out more broadly:
 
 | Need | Suggested focused skill | Useful pilot output |
 | --- | --- | --- |
-| Literature-review synthesis | `research-writing-literature` | Mechanism-based evidence map and gap statement |
+| Literature-review synthesis | `research-writing-literature` (writing plugin) | Mechanism-based evidence map and gap statement |
 | Experimental or CFD planning | `research-data-analysis` | Baseline case, hypothesis, and decision-oriented DOE |
-| Student draft feedback | `research-mentor-review` | Prioritized revision memo with evidence and next actions |
-| Manuscript revision | `reviewer-author-loop` | Reviewer issues, revision plan, verification record, and human-pause items |
+| Student draft feedback | `research-mentor-review` (writing plugin) | Prioritized revision memo with evidence and next actions |
+| Manuscript revision | `reviewer-author-loop` (writing plugin) | Reviewer issues, revision plan, verification record, and human-pause items |
 | Thermal-fluid interpretation | `thermal-fluid-analysis` | Assumption list, governing mechanism, and validity limits |
+
+Skills marked "writing plugin" are installed from [Technical Research Writing Skills](https://github.com/hanhuark/technical-research-writing-skills).
 
 Keep unpublished manuscripts, confidential proposals, student records, sponsor-restricted data, and credentials out of public issue reports. The responsible author, instructor, and investigator remain accountable for all scientific and professional decisions.
 

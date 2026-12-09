@@ -96,7 +96,7 @@ claude --plugin-dir ./mechanical-engineering-research-skill
 /thermal-fluid-research-workflow:me-cfd-review
 /thermal-fluid-research-workflow:me-correlation-check
 /thermal-fluid-research-workflow:me-experiment-plan
-/thermal-fluid-research-workflow:me-figure-discussion
+/thermal-fluid-research-workflow:me-build-schematic
 ```
 
 ## 工作流命令
@@ -106,10 +106,9 @@ claude --plugin-dir ./mechanical-engineering-research-skill
 | [`me-correlation-check.md`](commands/me-correlation-check.md) | 检查方程、关联式和无量纲数是否在适用范围内。 |
 | [`me-cfd-review.md`](commands/me-cfd-review.md) | 审查 CFD 设置、网格、壁面处理、收敛、验证和结论强度。 |
 | [`me-experiment-plan.md`](commands/me-experiment-plan.md) | 规划传感器、标定、不确定度、重复性、热损失修正和安全检查。 |
-| [`me-lit-matrix.md`](commands/me-lit-matrix.md) | 建立按机理组织的文献矩阵。 |
-| [`me-figure-discussion.md`](commands/me-figure-discussion.md) | 将图表结果改写为有物理解释的讨论。 |
-| [`me-proposal-aims.md`](commands/me-proposal-aims.md) | 将申请书目标改写为可评审的技术目标。 |
 | [`me-code-sanity.md`](commands/me-code-sanity.md) | 审查研究代码中的单位、可复现性、数据泄漏和物理 sanity check。 |
+
+写作类技能与命令（文献综述与文献矩阵、图表讨论、申请书、审稿与修改循环、导师反馈、作者访谈式写作）已移至配套插件 [Technical Research Writing Skills](https://github.com/hanhuark/technical-research-writing-skills)。两个插件可同时安装，技能与命令名称互不重复。
 
 ## 示例
 

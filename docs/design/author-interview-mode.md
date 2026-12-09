@@ -61,6 +61,8 @@ Drafting rules:
 - `skills/mechanical-engineering-research/references/author-guided-ai-writing.md`: interview protocol, drafting rules, decision record, short-form depth.
 - `skills/mechanical-engineering-research/references/author-interview-question-bank.md` (new): question bank.
 - `skills/mechanical-engineering-research/assets/templates/author-decision-record.md` (new): blank template, required by `scripts/validate_repo.py`.
+The command and the `research-writing-literature` routing listed below moved to technical-research-writing-skills on 2026-12-08.
+
 - `commands/me-author-guided-writing.md`: intake, interview rounds, record, unit drafting, reader review, consistency pass.
 - `skills/research-writing-literature/SKILL.md`: trigger phrases and interview routing.
 - `skills/mechanical-engineering-research/SKILL.md` and `README.md`: updated workflow descriptions.

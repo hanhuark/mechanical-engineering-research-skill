@@ -126,7 +126,7 @@ Run the short-form interview: the takeaway, the evidence source, and the claim c
 
 ### Full manuscript, review, or proposal
 
-Run the full interview and keep the decision record. Use the claim-evidence ledger for the claims table when the document has many claims, and conduct at least one separate author decision review before final line editing. Use `research-workflow-and-revision.md` for the broader research workflow and `technical-argument-audit.md` for equations, figures, and claims.
+Run the full interview and keep the decision record. Use the claim-evidence ledger for the claims table when the document has many claims, and conduct at least one separate author decision review before final line editing. Use `research-workflow-and-revision.md` for the broader research workflow and `technical-argument-audit.md` in the companion writing plugin's `research-writing-literature` skill for equations, figures, and claims.
 
 ## Decision record at handoff
 
