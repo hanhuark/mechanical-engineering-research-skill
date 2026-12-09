@@ -20,6 +20,23 @@ python scripts\sync_harness_adapters.py
 
 Run the generator after adding or renaming a canonical skill. The repository validator detects a missing or stale adapter.
 
+## Gemini CLI
+
+Gemini CLI discovers the existing neutral adapter under the agents skills
+directory. Open this repository as a workspace, then use the skill-list command
+to confirm discovery and reload it after an update. For a global installation,
+copy the canonical skill folders into the Gemini user skills directory; use the
+canonical folders because they include references and supporting resources.
+
+## MorphMind
+
+MorphMind does not document automatic discovery of repository skill folders.
+Upload the compact specialist profile in
+[MORPHMIND.md](MORPHMIND.md) to the intended specialist instead. The profile
+does not execute code and does not synchronize automatically. Review the
+platform's current data-use terms before uploading unpublished or restricted
+research material.
+
 ## Global Installation
 
 For a global local installation, copy every canonical skill folder, not an adapter folder. The canonical folders contain the references, templates, and scripts the agent needs after discovery.
@@ -41,7 +58,10 @@ For Google Antigravity, use the global install procedure in [ANTIGRAVITY.md](ANT
 
 ## GitHub Copilot
 
-Copilot supports repository instructions, agent instructions, prompt files, and custom agents. It does not need a duplicate of this skill suite. In a research project that contains a local copy or Git submodule of this repository, add a short `.github/copilot-instructions.md` file such as:
+Copilot can discover standard Agent Skills from the neutral agents skills
+directory. In a research project that contains a local copy or Git submodule of
+this repository, add a short Copilot instruction file only when an explicit
+route to the canonical suite is useful:
 
 ```markdown
 For thermal-fluid mechanical-engineering research tasks, read and follow the
@@ -63,6 +83,8 @@ Use a path that actually exists in that project. Keep the Copilot instruction sh
 ## Official Documentation
 
 - [Google Antigravity Agent Skills](https://antigravity.google/docs/skills/)
+- [Gemini CLI Agent Skills](https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/using-agent-skills.md)
 - [Cursor Agent Skills](https://cursor.com/changelog/2-4)
 - [OpenCode Skills](https://opencode.ai/docs/skills/)
-- [GitHub Copilot Custom Instructions](https://docs.github.com/en/copilot/how-tos/copilot-in-your-ide/customize-copilot/configure-custom-instructions/add-repository-instructions-in-your-ide)
+- [GitHub Copilot Agent Skills](https://docs.github.com/en/copilot/reference/customization-cheat-sheet)
+- [MorphMind Specialist Skills](https://doc.morphmind.ai/learn/specialist-skills/)
