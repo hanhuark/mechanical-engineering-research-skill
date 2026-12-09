@@ -6,6 +6,9 @@ All notable changes to the Thermal-Fluid Research Workflow Plugin are documented
 
 ### Added
 
+- Moved platform and discovery badges beneath the README positioning statement,
+  added a LinkedIn Follow badge, and renamed the visible README title to
+  Mechanical Engineering Research Skills while retaining the repository name.
 - Added an adaptive manuscript-improvement route and a plain-language command
   for manuscripts, proposals, reports, and reviews. It audits first, directly
   revises safe editorial issues, and asks focused author questions only for

@@ -1,11 +1,23 @@
-# Mechanical Engineering Research Skill | Thermal-Fluid Research Workflow Plugin
+# Mechanical Engineering Research Skills | Thermal-Fluid Research Workflow
 
 Repository scope, evidence, and reuse boundaries are also available in the
 [NED3 resource manifest](.ned3/resource-manifest-v0.1.json).
 
 [English](README.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md)
 
-**A domain-rigor layer and modular skill suite for thermal-fluid mechanical engineering research with AI agents.**
+**A writing-first, domain-rigor skill suite for thermal-fluid mechanical engineering research with AI agents.**
+
+[![Version](https://img.shields.io/badge/version-v0.4.0-blue?style=for-the-badge)](CHANGELOG.md)
+[![Codex Plugin](https://img.shields.io/badge/Codex-Plugin-blue?style=for-the-badge)](.codex-plugin/plugin.json)
+[![Claude Code](https://img.shields.io/badge/Claude%20Code-Plugin-purple?style=for-the-badge)](.claude-plugin/plugin.json)
+[![Google Antigravity](https://img.shields.io/badge/Google%20Antigravity-Agent%20Skill-4285F4?style=for-the-badge)](docs/ANTIGRAVITY.md)
+[![Cursor](https://img.shields.io/badge/Cursor-Agent%20Skill-111111?style=for-the-badge)](docs/HARNESS_COMPATIBILITY.md)
+[![OpenCode](https://img.shields.io/badge/OpenCode-Agent%20Skill-4F46E5?style=for-the-badge)](docs/HARNESS_COMPATIBILITY.md)
+[![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-Compatible-24292F?style=for-the-badge)](docs/HARNESS_COMPATIBILITY.md)
+[![Domain](https://img.shields.io/badge/Domain-Thermal--Fluids-orange?style=for-the-badge)](#what-it-catches)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/hanhuark/mechanical-engineering-research-skill?style=for-the-badge)](https://github.com/hanhuark/mechanical-engineering-research-skill/stargazers)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Follow-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/han-hu-6a0b1630/)
 
 Generic research agents can summarize papers and draft prose. This plugin helps them do the harder mechanical-engineering work: check heat-transfer and fluid-flow assumptions, catch invalid correlation use, question CFD validation, protect uncertainty analysis, explain mechanisms, and turn evidence into decision-ready research artifacts.
 
@@ -24,18 +36,6 @@ The suite keeps task-specific instructions small and discoverable while retainin
 | [`research-schematic-design`](skills/research-schematic-design/SKILL.md) | Editable scientific schematics, graphical abstracts, and facility or workflow figures |
 | [`research-mentor-review`](skills/research-mentor-review/SKILL.md) | Constructive, actionable student-facing research feedback |
 | [`reviewer-author-loop`](skills/reviewer-author-loop/SKILL.md) | Iterative peer review, revision, verification, and re-review |
-
-[![Version](https://img.shields.io/badge/version-v0.4.0-blue?style=for-the-badge)](CHANGELOG.md)
-[![Codex Plugin](https://img.shields.io/badge/Codex-Plugin-blue?style=for-the-badge)](.codex-plugin/plugin.json)
-[![Claude Code](https://img.shields.io/badge/Claude%20Code-Plugin-purple?style=for-the-badge)](.claude-plugin/plugin.json)
-[![Google Antigravity](https://img.shields.io/badge/Google%20Antigravity-Agent%20Skill-4285F4?style=for-the-badge)](docs/ANTIGRAVITY.md)
-[![Cursor](https://img.shields.io/badge/Cursor-Agent%20Skill-111111?style=for-the-badge)](docs/HARNESS_COMPATIBILITY.md)
-[![OpenCode](https://img.shields.io/badge/OpenCode-Agent%20Skill-4F46E5?style=for-the-badge)](docs/HARNESS_COMPATIBILITY.md)
-[![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-Compatible-24292F?style=for-the-badge)](docs/HARNESS_COMPATIBILITY.md)
-[![Skill](https://img.shields.io/badge/Codex-Skill-teal?style=for-the-badge)](skills/mechanical-engineering-research/SKILL.md)
-[![Domain](https://img.shields.io/badge/Domain-Thermal--Fluids-orange?style=for-the-badge)](#what-it-catches)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/hanhuark/mechanical-engineering-research-skill?style=for-the-badge)](https://github.com/hanhuark/mechanical-engineering-research-skill/stargazers)
 
 If this helps your research workflow, please star the repo so other mechanical-engineering researchers can find it.
 
