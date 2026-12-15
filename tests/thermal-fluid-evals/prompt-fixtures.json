@@ -296,5 +296,15 @@
       "ask in the next round where the analysis belongs, without drafting it into a section first",
       "keep the stated motivation unchanged in the record until the analysis supports or revises it"
     ]
+  },
+  {
+    "id": "ae-hit-rate-plateau",
+    "prompt": "In a flow boiling test, the AE hit rate from each sensor levels off near the same value at high heat flux while AE counts keep rising. The student proposes that bubble activity saturates. The hit timing was decoded from the binary .DTA file.",
+    "expected_checks": [
+      "read the HDT, HLT, PDT and maximum duration from the acquisition software report instead of the decoded file",
+      "check the minimum gap between hits against HDT + HLT and against the HLT after maximum-duration hits",
+      "compute each sensor's busy fraction from durations and the closing interval before a physical reading",
+      "give the AE hit rate and AE count rate in s^-1 and define an AE hit"
+    ]
   }
 ]

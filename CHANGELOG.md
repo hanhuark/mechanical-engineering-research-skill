@@ -6,6 +6,12 @@ All notable changes to the Thermal-Fluid Research Workflow Plugin are documented
 
 ### Added
 
+- `acoustic-emission-sensing.md`: AE hit features and their checks, the hit
+  timing parameters (HDT, HLT, PDT, maximum duration) and the dead time they
+  set, reading acquisition settings from the software report, checks of hit
+  data against continuous waveforms, AE methods figures, error bars, standards
+  to cite, and practical MISTRAS AEwin and EasyAE notes. Routed from
+  `SKILL.md` and listed in the README.
 - Error-bar pairing guidance in `scientific-figure-and-artifact-qa.md`: pair a
   mean with its standard deviation and a median with its interquartile range,
   apply one convention across a document, state the bar, the sampled unit and
