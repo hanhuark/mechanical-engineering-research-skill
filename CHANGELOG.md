@@ -2,6 +2,16 @@
 
 All notable changes to the Thermal-Fluid Research Workflow Plugin are documented here.
 
+## Unreleased
+
+### Added
+
+- Error-bar pairing guidance in `scientific-figure-and-artifact-qa.md`: pair a
+  mean with its standard deviation and a median with its interquartile range,
+  apply one convention across a document, state the bar, the sampled unit and
+  the sample count in each caption, and keep spread, standard error,
+  measurement uncertainty and repeatability apart.
+
 ## v0.5.0 - 2026-12-09
 
 ### Breaking
