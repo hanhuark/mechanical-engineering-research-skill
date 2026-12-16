@@ -12,6 +12,16 @@ All notable changes to the Thermal-Fluid Research Workflow Plugin are documented
   data against continuous waveforms, AE methods figures, error bars, standards
   to cite, and practical MISTRAS AEwin and EasyAE notes. Routed from
   `SKILL.md` and listed in the README.
+- Time-driven RMS and ASL in `acoustic-emission-sensing.md`: the vendor
+  definitions, the RMS/ASL time constant and where to read it, statistics over
+  intervals longer than the time constant, a check of the ASL level against the
+  calibrated continuous stream, and wording for the definition. One eval
+  fixture (`ae-asl-definition`).
+
+### Changed
+
+- `acoustic-emission-sensing.md`: an AE methods figure adds a spectrogram or a
+  hit spectrum only when a reported result is computed from it.
 - Error-bar pairing guidance in `scientific-figure-and-artifact-qa.md`: pair a
   mean with its standard deviation and a median with its interquartile range,
   apply one convention across a document, state the bar, the sampled unit and

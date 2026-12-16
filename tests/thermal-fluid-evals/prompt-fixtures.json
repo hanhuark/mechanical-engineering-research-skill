@@ -306,5 +306,15 @@
       "compute each sensor's busy fraction from durations and the closing interval before a physical reading",
       "give the AE hit rate and AE count rate in s^-1 and define an AE hit"
     ]
+  },
+  {
+    "id": "ae-asl-definition",
+    "prompt": "A student defines the average signal level (ASL) as the RMS voltage of the AE signal in dB re 1 uV, reports no time constant, and treats every 10 ms time-driven ASL record of a state as an independent sample for the error bar.",
+    "expected_checks": [
+      "define the ASL as the vendor does: the RMS over the RMS/ASL time constant, converted to the dB_AE scale of the peak amplitude",
+      "report the RMS/ASL time constant and the time-driven rate, read from the acquisition setup",
+      "summarize the ASL over intervals longer than the time constant instead of treating 10 ms records as independent",
+      "check the ASL level against the RMS of the calibrated continuous stream before quoting it as an RMS voltage"
+    ]
   }
 ]
