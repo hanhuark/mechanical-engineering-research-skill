@@ -30,3 +30,5 @@ Do not multiply arbitrary levels of independent parameters simply because comput
 Preserve raw-data provenance, units, calibration and preprocessing steps, scripts/environment, deterministic inputs, and versioned outputs. Build plots around comparisons that test the hypothesis. Show uncertainty, sample size or repeat count where relevant, and avoid visually implying precision beyond the measurement or model.
 
 For ML, split data by experimental condition, video, specimen, or run when adjacent observations are correlated; distinguish predictive performance from physical validation and domain-transfer performance.
+
+Before reporting where a maximum or transition occurs among sampled states, test whether the top states are distinguishable and report a bracket when they are not. Before claiming that a signal tracks a physical quantity, compare it with a baseline that uses only the controlled variables. See [technical-writing-analysis.md](references/technical-writing-analysis.md#evidence-checks-during-compression).

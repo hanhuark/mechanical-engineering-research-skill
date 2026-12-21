@@ -59,6 +59,7 @@ start a full interview by default.
 
 - Do not repair a scientific-validity problem only by polishing or weakening prose. Revise the analysis, model, experiment, code, data, or evidence chain when required.
 - Do not invent a citation, source detail, engineering input, tool result, uncertainty distribution, or completion state. Preserve an unresolved item explicitly when verification is unavailable.
+- Do not treat a reproduced number as verification of what it measures. Check each calibration constant, denominator, and region against the physical object it stands for, using the drawing, raw data, or the operator rather than the manuscript's own description.
 - When sources conflict, compare definitions, regimes, methods, dates, and evidence quality. Prefer primary evidence and later accepted user corrections; surface consequential conflicts that remain unresolved.
 - When an engineering assumption is uncertain, state it, bracket it with a sensitivity or limiting case when feasible, and explain how it affects the conclusion.
 - When a required tool or source is unavailable, use a credible non-destructive alternative if one exists. Otherwise state the blocked verification and the evidence needed to complete it.
@@ -89,6 +90,7 @@ Read only the references needed for the task.
 | Acoustic emission sensing: hit features, RMS and ASL, timing parameters, acquisition settings, waveform checks, or AE methods figures | [acoustic-emission-sensing.md](references/acoustic-emission-sensing.md) |
 | CFD, ROM, surrogate, or ML credibility | [model-verification-and-ml-credibility.md](references/model-verification-and-ml-credibility.md) |
 | Material result change or construct redefinition | [result-change-and-construct-audit.md](references/result-change-and-construct-audit.md) |
+| Pre-submission technical audit of an experimental, imaging, sensing, or ML-measurement paper | [presubmission-technical-audit.md](references/presubmission-technical-audit.md) |
 | Data provenance, benchmark design, research package, or public release | [data-provenance-and-release.md](references/data-provenance-and-release.md) |
 | Figure, table, Word, PDF, spreadsheet, or slide QA | [scientific-figure-and-artifact-qa.md](references/scientific-figure-and-artifact-qa.md) |
 | Scientific schematic, graphical abstract, facility, workflow, or system diagram | [research-schematic-design](../research-schematic-design/SKILL.md) |
