@@ -51,6 +51,7 @@ List every open issue with the claims, figures, tables, highlights, and released
 
 ## 6. Extrema, Transitions, And Tracking Claims
 
+- For a claimed onset, identify the observation and criterion used to label each state. A jump used to define the event cannot independently validate detection by that signal. For a stepped experiment with a persistent transition, distinguish the last confirmed negative and first confirmed positive from the unknown onset between them. If the first observation is positive, report that onset was already reached by that observation.
 - Test whether the top sampled states are distinguishable before reporting where a maximum or a transition occurs.
 - Test a claim that a signal tracks a physical quantity against a baseline that uses only the controlled variables, and report counterexamples.
 - See [Evidence Checks During Compression](technical-writing-analysis.md#evidence-checks-during-compression).
