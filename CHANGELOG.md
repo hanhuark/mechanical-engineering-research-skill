@@ -6,6 +6,52 @@ All notable changes to the Thermal-Fluid Research Workflow Plugin are documented
 
 ### Added
 
+- `presubmission-technical-audit.md`: an ordered pre-submission audit for
+  experimental, imaging, sensing, and ML-measurement papers. It starts with
+  triage by dependency, then covers geometry and scale, facility parameters,
+  steady windows and energy balance, model-derived quantities, timing across
+  modalities, extrema and tracking claims, corrections in flight, release
+  consistency, novelty, and the venue handoff. Each step has a hold condition.
+  Routed from the coordinator `SKILL.md`, the thermal-fluid-analysis Final
+  Check, and `research-workflow-and-revision.md`, and listed in the README.
+- Lessons from the pre-submission revision of an experimental imaging and
+  sensing paper, written with synthetic examples:
+  - `experimental-design-and-uncertainty.md`:
+    - a Spatial Scale And Measurement Region subsection: scale from a target
+      or a known length; physical surfaces taken from the drawing and the rig
+      builder, not from image brightness; a field-of-view check; area
+      fractions normalized by the region the phase can occupy;
+    - three timing terms: `synchronized`, `time-aligned`, and
+      `paired by operating state`, with record durations compared with
+      analysis windows;
+    - steady windows defined from the response variables, with the drift
+      reported for each window;
+    - a per-state energy balance read by the sign pattern of the residuals;
+    - facility parameters reconciled across papers, notes, and the dataset
+      record, and operator flags carried into the methods.
+  - `model-verification-and-ml-credibility.md`:
+    - area, count, and size validated separately;
+    - labeled images mapped to their source recordings;
+    - the checkpoint's training set confirmed from the log;
+    - post hoc thresholds labeled as such;
+    - baselines described from their code.
+  - `result-change-and-construct-audit.md`:
+    - verify the construct, not only the arithmetic;
+    - reproduce old outputs before recomputing, with no single-ratio
+      conversion;
+    - an impact table and correction-only edits.
+  - `technical-writing-analysis.md`: bootstrap tests before reporting an
+    extremum's location, and a control-only baseline before a tracking claim.
+  - `data-provenance-and-release.md`: a Paper-Release Consistency section.
+  - `research-coding.md`: composite join keys.
+  - `research-workflow-and-revision.md`: setup questions answered from
+    primary evidence, and full-text reads of the closest cited work.
+  - Coordinator Integrity Gates: a reproduced number does not verify what it
+    measures.
+- Three eval fixtures: `image-scale-from-bright-band`,
+  `multimodal-pairing-and-tracking-claim`, and
+  `segmentation-count-peak-and-release`.
+
 - `acoustic-emission-sensing.md`: AE hit features and their checks, the hit
   timing parameters (HDT, HLT, PDT, maximum duration) and the dead time they
   set, reading acquisition settings from the software report, checks of hit

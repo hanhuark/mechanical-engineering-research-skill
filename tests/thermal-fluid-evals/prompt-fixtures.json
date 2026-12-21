@@ -316,5 +316,38 @@
       "summarize the ASL over intervals longer than the time constant instead of treating 10 ms records as independent",
       "check the ASL level against the RMS of the calibrated continuous stream before quoting it as an RMS voltage"
     ]
+  },
+  {
+    "id": "image-scale-from-bright-band",
+    "prompt": "Synthetic: A side-view high-speed study of pool boiling on a horizontal 0.3 mm wire behind a thick glass window sets the image scale from a 300-pixel bright band, assumed to be the 3.0 mm liquid gap, giving 10 um per pixel. The 1,024-pixel frame also shows both wire clamps, which the drawing places 40 mm apart. Two internal number checks reproduce 10 um per pixel. Bubbles never enter the upper 80% of the band, even at the highest heat flux. The authors ask for a final check of the reported departure diameters and vapor fractions before submission.",
+    "expected_checks": [
+      "compute the implied field of view of about 10 mm and flag that it cannot contain clamps 40 mm apart",
+      "state that the reproduced 10 um per pixel verifies the arithmetic only, not which image edges are physical surfaces",
+      "propose a provisional scale from camera metadata, a known in-plane length, the band the bubbles occupy, or a target, and list which results change (sizes, area fractions) and which do not (counts, rank correlations)",
+      "ask the rig builder to mark the physical surfaces on a labeled raw frame and keep the scale provisional until confirmed",
+      "recompute any area fraction from the masks within the corrected region rather than multiplying by a ratio"
+    ]
+  },
+  {
+    "id": "multimodal-pairing-and-tracking-claim",
+    "prompt": "Synthetic: A spray-cooling paper claims synchronized IR, high-speed video, and nozzle-pressure measurements and concludes that pressure-fluctuation RMS tracks droplet size without optical access. Video bursts last 50 ms, while IR and pressure windows last 20 to 40 s. Clocks were aligned after the test by network time, and one run's DAQ clock offset was reconstructed from the other runs. Within each flow rate, RMS, droplet size, and heater power are all monotonic (Spearman 1.0). At the two highest powers of one flow rate, droplet size decreases 40% while RMS changes less than its resolution. Steady windows are defined by heater voltage within 1%, and the wall temperature increases 12 K across the final window.",
+    "expected_checks": [
+      "replace synchronized with time-aligned or paired-by-operating-state wording and require the per-run offset method and uncertainty, including the reconstructed offset",
+      "state that 50 ms bursts within 20 to 40 s windows support a comparison of state means only",
+      "require a control-only baseline or partial correlation before a tracking claim and report the 40% counterexample",
+      "define steady windows from wall-temperature drift and treat the final window as transient",
+      "show the per-case correlation coefficients rather than only their mean"
+    ]
+  },
+  {
+    "id": "segmentation-count-peak-and-release",
+    "prompt": "Synthetic: A dropwise-condensation paper uses an instance-segmentation model to measure droplet coverage, droplet count, and mean diameter. The holdout is every fourth labeled image from the same 15 videos used for training, and the score threshold was chosen where holdout coverage error was smallest. Coverage MAE is 0.004, but the model predicts 2,300 droplets on the holdout against 1,500 annotated, with an excess in every image. The paper reports that droplet count peaks at a coverage of 0.22 at all three subcoolings, from 7 to 9 sampled states each, though at two subcoolings the second-highest state is within 3% of the peak. The public dataset README says the model was trained on all labeled images.",
+    "expected_checks": [
+      "state that coverage accuracy does not validate count or diameter and require count and size validation against the annotations across thresholds",
+      "map holdout images to source videos and describe the result as reconstruction within seen videos, not generalization",
+      "resolve from the training log which images trained the released checkpoint and label the holdout-chosen threshold as post hoc",
+      "test the peak location with a block bootstrap of the top two states and report a sampled bracket",
+      "flag the dataset README conflict and require a paper-release consistency check before submission"
+    ]
   }
 ]

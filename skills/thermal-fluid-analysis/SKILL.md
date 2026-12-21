@@ -32,3 +32,5 @@ For each important figure, move through: what is plotted; what changes; the phys
 ## Final Check
 
 Before finalizing, check regime classification, property variation, phase state, coordinate/sign conventions, uncertainty, model validity, and safety or code constraints. Escalate unknown operating conditions that materially change the conclusion.
+
+Before a paper built on experiments, images, or sensor signals is submitted, run the ordered checks in [presubmission-technical-audit.md](../mechanical-engineering-research/references/presubmission-technical-audit.md).
