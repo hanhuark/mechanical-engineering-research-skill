@@ -349,5 +349,23 @@
       "test the peak location with a block bootstrap of the top two states and report a sampled bracket",
       "flag the dataset README conflict and require a paper-release consistency check before submission"
     ]
+  },
+  {
+    "id": "coverage-cancellation-and-boundaries",
+    "prompt": "Synthetic: Two methods map frost on a plate. One scores the whole camera image and the other scores only the plate. On 1,000 valid plate pixels one method misses 60 frost pixels and adds 60 background pixels. Some crystals cross the plate edge and two blurred outlines overlap. The authors claim perfect segmentation and physical contact.",
+    "expected_checks": [
+      "rescore the reference and both methods on the same plate pixels and test clipping before object counting or sizing",
+      "distinguish zero coverage error from a 12% pixel disagreement and inspect both error locations",
+      "define rules for unresolved outlines and uncertain labels without inferring contact from projected overlap"
+    ]
+  },
+  {
+    "id": "pairwise-ranks-and-event-definition",
+    "prompt": "Synthetic: A pump test defines cavitation onset by the largest change in vibration and then uses the same change to validate a detector. In a second run cavitation is visible at the first setting. Vibration correlates differently with cavity count and mean length. Length is undefined at zero count. The two targets have identical ranks wherever both exist.",
+    "expected_checks": [
+      "require independent onset evidence for validation and distinguish onset already reached at the first setting from a measured onset location",
+      "retain zero counts and missing lengths and compare correlations on the same observations",
+      "check that Spearman coefficients coincide on common nonconstant ranks and avoid attributing the signal to one target from those correlations"
+    ]
   }
 ]
