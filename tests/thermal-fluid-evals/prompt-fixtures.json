@@ -172,7 +172,7 @@
   },
   {
     "id": "contrast-frame-rewrite",
-    "prompt": "Revise this proposal sentence in Han Hu's style: 'Availability in the hub is organized as a lifecycle rather than a download portal (Fig. 4).' Then check the rest of the section for similar sentences.",
+    "prompt": "Revise this proposal sentence in NED3 style: 'Availability in the hub is organized as a lifecycle rather than a download portal (Fig. 4).' Then check the rest of the section for similar sentences.",
     "expected_checks": [
       "remove the 'A rather than B' frame when B is an alternative no reader proposed",
       "name the actor and the action, as in 'The hub makes datasets available through four linked activities that repeat throughout the project'",

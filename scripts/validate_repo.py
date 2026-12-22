@@ -20,8 +20,8 @@ WRITING_REFERENCES = {
     "budget-and-justification.md",
     "citation-integrity.md",
     "dataset-software-review.md",
-    "han-hu-research-style.md",
-    "han-hu-style-calibration-protocol.md",
+    "ned3-research-style.md",
+    "ned3-style-calibration-protocol.md",
     "literature-review.md",
     "manuscript-intake-and-defaults.md",
     "manuscript-revision-submission.md",
@@ -196,7 +196,7 @@ def validate_skill_resources() -> None:
 
     style_files = {
         "skills/mechanical-engineering-research/SKILL.md": [
-            "For a manuscript authored or supervised by Han Hu",
+            "use NED3 writing preferences",
             "research-logo-and-identity.md",
         ],
         "skills/mechanical-engineering-research/references/research-logo-and-identity.md": [
