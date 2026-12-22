@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
-**Five AI agent skills for heat transfer, fluid mechanics, and thermal system design.** Use them to design experiments, review CFD, analyze measurements, prepare figures, and check the evidence behind a paper. You define the scientific question, check the results independently, and decide what they support.
+**Six AI agent skills for heat transfer, fluid mechanics, and thermal system design.** Use them to design experiments, review CFD, analyze measurements, prepare figures, and check the evidence behind a paper. You define the scientific question, check the results independently, and decide what they support.
 
 [Quick install](#quick-install) · [Try an example](#try-it) · [Choose a skill](#choose-a-skill) · [Technical checks](#what-it-catches) · [Before submission](#before-submission)
 
@@ -56,6 +56,7 @@ https://github.com/hanhuark/mechanical-engineering-research-skill
   skills/mechanical-engineering-research
   skills/thermal-fluid-analysis
   skills/research-data-analysis
+  skills/research-result-verification
   skills/research-schematic-design
   skills/research-slide-design
 Flag existing copies before replacing them. List the skills installed.
@@ -87,6 +88,7 @@ To update a clean clone, run `git pull --ff-only` from its root. Reinstall or re
 | [thermal-fluid-analysis](skills/thermal-fluid-analysis/SKILL.md) | Governing balances, correlation limits, experimental uncertainty, CFD credibility, or design tradeoffs |
 | [research-data-analysis](skills/research-data-analysis/SKILL.md) | Experimental design, reproducible data reduction, plots, or ML evaluation |
 | [research-schematic-design](skills/research-schematic-design/SKILL.md) | Editable apparatus diagrams, mechanism sketches, and graphical abstracts with checked geometry and labels |
+| [research-result-verification](skills/research-result-verification/SKILL.md) | Trace reported values to source rows and check calibration, units and affected claims. |
 | [research-slide-design](skills/research-slide-design/SKILL.md) | Research talks, posters, slide sequences, and speaker notes |
 
 Start with the coordinator if the task spans several areas. The coordinator and both analysis skills support the research interview. Available tools and data access depend on the host. The skills supply instructions, references, templates, and selected audit scripts. Bring the source material, software, and permissions needed for your task.
@@ -137,6 +139,13 @@ flowchart TB
 | Can a sensor distinguish two physical quantities? | Compare against the controlled variables. Check which observations entered each correlation and whether the quantities have identical ranks. [Analysis checks](skills/mechanical-engineering-research/references/technical-writing-analysis.md#evidence-checks-during-compression) |
 | What changes after a calibration correction? | Reproduce the previous calculation, recompute from source data, and track affected figures, thresholds, group membership, and claims. [Result-change audit](skills/mechanical-engineering-research/references/result-change-and-construct-audit.md) |
 
+## Verify results and figures
+
+- “Check a changed calibration against the source rows, captions, panels and text. Keep unrelated wording.”
+- “Render the export at its final column width and flag missing labels and small text.”
+
+See [result verification](skills/research-result-verification/SKILL.md) and the [optional export check](skills/research-data-analysis/SKILL.md#verification-before-release). The [local companion reader](skills/mechanical-engineering-research/references/companion-skills.md#optional-local-guidance) supports opt-in guidance for formal screening, figures, bilingual editing and experiment tracking. No external skill is enabled by default.
+
 ## Before submission
 
 > Audit this paper against the analysis scripts, source tables, figures, and proposed data release. Identify issues that could change the conclusions first. For each issue, give its location, affected claims, and the evidence needed to resolve it. Leave the manuscript unchanged.
@@ -165,6 +174,8 @@ Use the [claim–evidence ledger](skills/mechanical-engineering-research/assets/
 - **Related projects** include [BubbleID](https://github.com/cldunlap73/BubbleID), [SeqReg](https://github.com/cldunlap73/SeqReg), [CFDTwin](https://github.com/UARK-NED3/CFDTwin), [DataDroid](https://github.com/spier16/DataDroid-LAM), and [Machine Learning for Engineers](https://github.com/hanhuark/machine-learning-for-engineers).
 
 ## Validation
+
+Run `python scripts/check_writing_handoff.py PATH_TO_WRITING_CHECKOUT` against a companion release with result bindings v1. This checks referenced file paths, command basenames and the shared CSV header without executing any companion code. CI pins the reviewed writing commit. Update that pin when changing the supported writing release.
 
 Run these checks from the repository root with Python 3.11, the version used in [CI](.github/workflows/validate.yml).
 

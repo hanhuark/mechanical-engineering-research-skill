@@ -44,7 +44,7 @@ Use **Academic Research Skills** as the workflow scaffold, then apply
 mechanical-engineering-research to the claim-evidence map, literature
 synthesis, methods, results, figures, and final engineering audit. Use the
 author-guided writing and anti-formulaic references in the companion
-[Technical Research Writing Skills](https://github.com/hanhuark/technical-research-writing-skills)
+[Scientific Writing Skills](https://github.com/hanhuark/scientific-writing-skills)
 plugin for the final reader-first revision.
 
 ### AI/ML method for thermal systems
@@ -82,3 +82,7 @@ is never evidence that an output is correct.
 - A companion is optional. For routine thermal-fluid analysis, writing,
   proposal development, plotting, schematics, and mentoring, prefer the
   smallest relevant skill from this suite.
+
+## Local routing
+
+The [coordinator's routing guide](../skills/mechanical-engineering-research/references/companion-skills.md#optional-local-guidance) lists supported hosts, exact task triggers, native fallbacks and opt-in instructions. A registry entry alone never enables a provider. Avoid bulk installs into a shared skills directory. Different projects can publish a skill under the same name.

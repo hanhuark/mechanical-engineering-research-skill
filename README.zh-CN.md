@@ -2,7 +2,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)
 
-本项目包含五个面向传热、流体力学和热系统设计的 AI 技能，可用于设计实验、审查 CFD 模型、分析测量数据、制作科研图表和核查论文证据。研究者提出科学问题，独立检验结果，并对结论负责。
+本项目包含六个面向传热、流体力学和热系统设计的 AI 技能，可用于设计实验、审查 CFD 模型、分析测量数据、制作科研图表和核查论文证据。研究者提出科学问题，独立检验结果，并对结论负责。
 
 [快速安装](#快速安装) · [试用示例](#试用示例) · [选择技能](#选择技能) · [投稿前检查](#投稿前检查) · [工作流命令](#工作流命令)
 
@@ -46,7 +46,7 @@ git clone https://github.com/hanhuark/mechanical-engineering-research-skill.git
 cd mechanical-engineering-research-skill
 ```
 
-输入 `$` 并选择 `mechanical-engineering-research`，或在请求中直接写明技能名称。若要在自己的项目中使用，可让 `$skill-installer` 从本仓库的 `skills/` 目录安装五个技能，或按需安装其中一个。手动安装时，请将[完整技能文件夹](skills/)复制到项目的 `.agents/skills/` 目录。仓库内的[适配文件](.agents/skills/)依赖相对路径，单独复制无法包含完整指南。详见 [Codex 技能文档](https://developers.openai.com/codex/skills/)。
+输入 `$` 并选择 `mechanical-engineering-research`，或在请求中直接写明技能名称。若要在自己的项目中使用，可让 `$skill-installer` 从本仓库的 `skills/` 目录安装六个技能，或按需安装其中一个。手动安装时，请将[完整技能文件夹](skills/)复制到项目的 `.agents/skills/` 目录。仓库内的[适配文件](.agents/skills/)依赖相对路径，单独复制无法包含完整指南。详见 [Codex 技能文档](https://developers.openai.com/codex/skills/)。
 
 ### Claude Code
 
@@ -68,6 +68,7 @@ claude --plugin-dir ./mechanical-engineering-research-skill
 | [thermal-fluid-analysis](skills/thermal-fluid-analysis/SKILL.md) | 守恒关系、关联式适用范围、实验不确定度、CFD 验证和设计权衡 |
 | [research-data-analysis](skills/research-data-analysis/SKILL.md) | 实验设计、可复现的数据处理、绘图和机器学习评估 |
 | [research-schematic-design](skills/research-schematic-design/SKILL.md) | 可编辑的实验装置图、机理图和图文摘要 |
+| [research-result-verification](skills/research-result-verification/SKILL.md) | 核对原始结果、标定、单位和受影响的论文数据。 |
 | [research-slide-design](skills/research-slide-design/SKILL.md) | 学术报告、海报、幻灯片和讲稿 |
 
 主技能和两个分析技能均支持研究访谈。实际能使用的工具和数据取决于运行环境及授权。配套的 [Scientific Writing Skills](https://github.com/hanhuark/scientific-writing-skills) 提供文献综合、论文润色、作者访谈式修改、项目申请和审稿回复支持。研究访谈可单独运行。旧版写作命令请查阅[迁移指南](https://github.com/hanhuark/scientific-writing-skills/blob/main/docs/MIGRATION.md)。

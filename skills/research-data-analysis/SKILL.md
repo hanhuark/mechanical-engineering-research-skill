@@ -36,3 +36,9 @@ Preserve raw-data provenance, units, calibration and preprocessing steps, script
 For ML, split data by experimental condition, video, specimen, or run when adjacent observations are correlated; distinguish predictive performance from physical validation and domain-transfer performance.
 
 Before reporting where a maximum or transition occurs among sampled states, test whether the top states are distinguishable and report a bracket when they are not. Before claiming that a signal tracks a physical quantity, compare it with a baseline that uses only the controlled variables. See [technical-writing-analysis.md](references/technical-writing-analysis.md#evidence-checks-during-compression).
+
+## Verification before release
+
+For updated definitions or results, pass source rows, approved definitions, data split, precision and every affected location to research-result-verification if installed. Otherwise trace dependencies manually. For a calibration change, check baseline and reference labels as well as predictions. Check statistical independence at the level of experiments, specimens or simulations before treating frames as replicates.
+
+For a trusted PDF or SVG with PyMuPDF available, run `python scripts/check_export.py FIGURE --width-mm 85 --min-pt 6 --labels "Panel A" "Time"` from this skill, substituting the journal's actual display width and minimum label size. The example sizes are adjustable. This optional local check renders each page and looks for missing text, small fonts and possible clipping. Exit 1 requires review and 2 indicates the file or check was unavailable. Text extraction can miss cropped content, raster labels or outlines. Inspect a real final-size rendering for alignment, collisions, colors and correct scales. If the dependency is absent, use an available viewer and disclose the manual checks.
