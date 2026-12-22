@@ -95,6 +95,8 @@ Start with the coordinator if the task spans several areas. The coordinator and 
 
 ### Scientific writing and companion skills
 
+For a student writing interview, start with `$scientific-writing` in interactive revising mode and request **NED3 style**. Bring in `$mechanical-engineering-research` when the argument depends on a physical assumption, measurement definition, recalculation or validation decision. The [writing suite](https://github.com/hanhuark/scientific-writing-skills#optional-author-style) includes a student prompt.
+
 The engineering suite checks what the evidence supports. The separate [Scientific Writing Skills](https://github.com/hanhuark/scientific-writing-skills) plugin provides literature synthesis, manuscript polishing and author-guided revision, proposal development, reviewer responses, and mentoring. Use the confirmed research plan when handing off a writing task. The research interview works without the writing plugin.
 
 Older instructions may refer to *Technical Research Writing Skills*. See the [writing migration guide](https://github.com/hanhuark/scientific-writing-skills/blob/main/docs/MIGRATION.md) for current names. Other optional tools are listed in [Companion Skills](docs/COMPANION-SKILLS.md).

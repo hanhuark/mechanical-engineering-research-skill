@@ -35,7 +35,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: hanhuark/scientific-writing-skills
-          ref: e75fc780c3af1ec776c659c28daa73f25bd8b1b8
+          ref: e0ce00e45acfba016d3d3d8cb80514c247fa92b7
           path: companion-writing
           persist-credentials: false
 

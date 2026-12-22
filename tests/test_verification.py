@@ -100,7 +100,7 @@ class VerificationTests(unittest.TestCase):
             self.assertNotIn("enabled", pin)
 
     def test_handoff_missing_command(self):
-        with self.assertRaisesRegex(ValueError, "commands/han-hu-draft"):
+        with self.assertRaisesRegex(ValueError, "commands/ned3-draft"):
             handoff.check(self.folder)
 
     @unittest.skipUnless(importlib.util.find_spec("fitz"), "optional PyMuPDF")
