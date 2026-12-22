@@ -2,6 +2,8 @@
 
 Use this reference for a substantial manuscript, review article, proposal, thesis chapter, or major revision that needs more than one focused skill. It provides a lightweight workflow; it does not require a multi-agent pipeline, fixed number of passes, or a new artifact for a small, bounded task.
 
+Use the researcher’s existing blueprint for Stage 1. If scientific direction is missing, complete the [research interview](human-directed-research.md) and obtain confirmation before gathering evidence or drafting. Carry the agreed choices through all stages.
+
 ## Choose The Workflow Depth
 
 - **Focused route:** use the specialist skill directly for a figure discussion, methods paragraph, citation check, technical calculation, or local prose revision.

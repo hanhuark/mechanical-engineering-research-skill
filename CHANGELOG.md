@@ -6,6 +6,8 @@ All notable changes to the Thermal-Fluid Research Workflow Plugin are documented
 
 ### Added
 
+- Human-directed research guidance and an adaptive interview for underspecified studies. The coordinator and both analysis skills ask up to three rounds, then wait for confirmation of the research blueprint. Well-defined work proceeds directly.
+
 - `presubmission-technical-audit.md`: an ordered pre-submission audit for
   experimental, imaging, sensing, and ML-measurement papers. It starts with
   triage by dependency, then covers geometry and scale, facility parameters,

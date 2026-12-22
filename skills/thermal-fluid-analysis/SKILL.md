@@ -7,6 +7,10 @@ description: Analyze thermal-fluid engineering systems, experiments, CFD, and co
 
 ## Purpose
 
+The researcher defines the purpose, central question, and any hypothesis, independently checks the evidence, and owns the conclusions. Support learning if the researcher cannot yet evaluate the method. Trace results to reproducible steps and identify what remains unverified.
+
+For underspecified research or an explicit interview request, follow the [research interview](references/human-directed-research.md) before analysis. Ask one batch at a time for up to three rounds, then summarize the plan and wait for explicit confirmation. Reuse prior decisions and proceed directly on well-defined tasks.
+
 Develop decision-ready thermal-fluid analysis without separating numerical output from physical meaning. State what is measured, simulated, derived, assumed, or inferred; retain units, sign conventions, property states, system boundaries, and applicability limits.
 
 ## Analysis Workflow

@@ -8,10 +8,10 @@ Use `mechanical-engineering-research` to plan or implement experimental, simulat
 
 Workflow:
 
-1. Start with a representative baseline case.
+1. Use the researcher's design. If the purpose or decisive comparison is open, complete the coordinator's research interview and wait for confirmation before analysis. Select a representative baseline case.
 2. Show the full raw-data to metric or figure pipeline on the baseline case.
 3. Define metrics, units, thresholds, filters, fitting windows, uncertainty, and sanity checks.
-4. Design hypothesis-driven DOE for experiments or simulations.
+4. Design a hypothesis-driven experiment or simulation when the researcher has specified a hypothesis to test.
 5. Avoid broad parameter sweeps until the dominant mechanisms and useful ranges are known.
 6. Use plots to reveal mechanisms, not merely display data.
 

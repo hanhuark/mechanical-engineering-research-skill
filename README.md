@@ -48,6 +48,18 @@ Want the fastest path? Start with [`QUICKSTART.md`](QUICKSTART.md).
 
 The plugin assists reasoning and workflow; it does not replace the investigator's scientific judgment, source verification, authorship responsibility, or data-rights obligations.
 
+## Human-directed research
+
+The researcher defines the purpose, central concept, and any hypothesis, and must be able to explain and independently check the result. AI can carry out searches, data processing, plotting, and drafting within that design. The researcher owns the interpretation and decides which conclusions the evidence supports.
+
+Try asking the coordinator:
+
+> Run an extensive literature review on pool boiling and summarize the key findings in a table.
+
+The [research interview](skills/mechanical-engineering-research/references/human-directed-research.md) asks what the table will help you decide, which information to extract, how to organize it, and whether to prioritize specific sources. It adapts to your replies for up to three rounds. It then summarizes the blueprint and waits for confirmation before starting the review. You can correct the summary. A specific request or a plan already supplied in the conversation can go straight to execution.
+
+The same workflow covers open-ended analysis, experiments, plotting, and scientific writing. It also works when using the thermal-fluid or data-analysis skill directly. No separate interview command is needed.
+
 ## Companion Skills
 
 This plugin is designed as the thermal-fluid domain layer in a larger research
