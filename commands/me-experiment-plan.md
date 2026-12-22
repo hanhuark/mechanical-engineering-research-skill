@@ -8,7 +8,7 @@ Use `mechanical-engineering-research` to design or review a thermal-fluid experi
 
 Workflow:
 
-1. Define the hypothesis, baseline case, dependent variables, independent variables, and controlled conditions.
+1. Start from the researcher's question and any hypothesis. If the purpose or decisive comparison is open, complete the coordinator's research interview and wait for confirmation before planning. Identify the baseline case, dependent variables, independent variables, and controlled conditions.
 2. Identify the facility, flow path, heating or cooling path, working fluid, geometry, and operating envelope.
 3. Specify sensors, calibration, sampling rate, synchronization, uncertainty, repeatability, and data reduction.
 4. Plan flow development, heat-loss correction, steady-state or transient criteria, degassing, startup, shutdown, and safety.

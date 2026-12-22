@@ -7,6 +7,10 @@ description: Design and analyze engineering experiments or simulations using bas
 
 ## Purpose
 
+The researcher defines the purpose, central question, and any hypothesis, independently checks the evidence, and owns the conclusions. Support learning if the researcher cannot yet evaluate the method. Trace results to reproducible steps and identify what remains unverified.
+
+For underspecified research or an explicit interview request, follow the [research interview](references/human-directed-research.md) before analysis. Ask one batch at a time for up to three rounds, then summarize the plan and wait for explicit confirmation. Reuse prior decisions and proceed directly on well-defined tasks.
+
 Produce understanding, not an exhaustive parameter sweep. Use a detailed baseline case to demonstrate the measurement/model chain, then choose experiments or simulations that can prove or disprove a stated hypothesis.
 
 ## Route To References
@@ -17,7 +21,7 @@ Produce understanding, not an exhaustive parameter sweep. Use a detailed baselin
 
 ## Hypothesis-Driven DOE
 
-1. State the mechanism and the falsifiable prediction.
+1. Start with the researcher's mechanism and falsifiable prediction. For exploratory work, use the researcher's question and label any emerging hypothesis as a proposal.
 2. Define a baseline with detailed diagnostics, data reduction, uncertainty, and expected limits.
 3. Select contrast cases that isolate mechanisms, including controls or negative cases when informative.
 4. Define response variables, sampling, replication, exclusions, and statistical/physical decision criteria before inspecting outcomes.

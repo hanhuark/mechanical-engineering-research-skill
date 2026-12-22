@@ -5,6 +5,17 @@ description: Apply source-aware mechanical-engineering judgment to research, ana
 
 # Mechanical Engineering Research
 
+## Human Direction Before Research
+
+Apply these requirements before routing substantive research to a specialist.
+
+1. **Independent judgment.** The researcher must be able to explain the method, evaluate correctness independently, and defend the conclusions. Unexpected results are welcome. If the field is unfamiliar, support learning with authoritative texts, primary evidence, and worked checks. Keep scientific conclusions provisional until the researcher can assess them.
+2. **Human ownership.** The researcher defines the purpose, central concept, and any hypothesis. Recover that blueprint from the request and available project context. Label AI suggestions as proposals. The researcher decides whether to adopt them, owns the final interpretation, and remains accountable for the conclusions.
+
+For an underspecified research request or an explicit request to be interviewed about a study, follow the [research interview](references/human-directed-research.md) **before starting work**. Ask one batch at a time for up to three rounds, adapting to the answers. Summarize the specific plan and wait for explicit confirmation before executing it. Otherwise proceed directly on well-defined tasks, including routine edits. Never substitute assumptions for missing scientific direction.
+
+During execution, trace consequential results to original evidence and reproducible steps. Verify them in proportion to risk and give the researcher a practical independent check, such as a source locator, a hand calculation, or an experimental benchmark. For unfamiliar methods or planning a verification, see [independent checks](references/human-directed-research.md#keep-the-result-independently-checkable). Distinguish checks actually performed from checks awaiting human review. Agreement between AI systems alone does not validate a result.
+
 ## Skill Suite
 
 Use this skill as the cross-cutting coordinator when a request spans multiple research activities. For a focused deliverable, use the specialist skill that owns it:
@@ -20,7 +31,7 @@ The coordinator retains the evidence and integrity gates below. Do not load all 
 
 For a substantial manuscript, review article, proposal, thesis chapter, or major revision, use the integrated workflow in [research-workflow-and-revision.md](references/research-workflow-and-revision.md). It coordinates the specialist skills around a shared evidence map, narrative architecture, revision roadmap, and final verification. Do not force a focused task through the full workflow.
 
-When AI will draft or substantially revise research writing, use the author-guided workflow in the writing plugin ([author-guided-ai-writing.md](https://github.com/hanhuark/technical-research-writing-skills/blob/main/skills/technical-research-writing/references/author-guided-ai-writing.md)) to retain author control of the scientific story before drafting and at the revision decision gate. It interviews the author in rounds before drafting, keeps an author decision record, and drafts one unit at a time from that record, without treating style as evidence of authorship.
+Carry the confirmed research blueprint into writing. Do not repeat research intake or reset its round limit. When AI will draft or substantially revise research writing, use the author-guided workflow in the writing plugin ([author-guided-ai-writing.md](https://github.com/hanhuark/technical-research-writing-skills/blob/main/skills/technical-research-writing/references/author-guided-ai-writing.md)) to retain author control of the scientific story before drafting and at the revision decision gate. It interviews the author in rounds before drafting, keeps an author decision record, and drafts one unit at a time from that record, without treating style as evidence of authorship.
 
 For a plain-language request to improve a manuscript, proposal, report, or
 review, first read [manuscript-intake-and-defaults.md](https://github.com/hanhuark/technical-research-writing-skills/blob/main/skills/technical-research-writing/references/manuscript-intake-and-defaults.md)
@@ -33,7 +44,7 @@ start a full interview by default.
 
 1. Define the engineering decision or research question.
    - Identify the system, geometry, materials or fluid, operating regime, boundary and initial conditions, outputs, constraints, and intended user.
-   - Ask only for missing information that materially changes scientific validity or the work path. Otherwise state bounded assumptions and proceed.
+   - Ask only for missing information that materially changes scientific validity or the work path. State bounded assumptions only for routine choices within the agreed design.
 
 2. Classify the evidence before interpreting it.
    - Label important inputs and results as measured, reported, simulated, derived, assumed, inferred, illustrative, screening-level, proposed, or independently validated.

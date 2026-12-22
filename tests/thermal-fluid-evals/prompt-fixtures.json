@@ -367,5 +367,67 @@
       "retain zero counts and missing lengths and compare correlations on the same observations",
       "check that Spearman coefficients coincide on common nonconstant ranks and avoid attributing the signal to one target from those correlations"
     ]
+  },
+  {
+    "id": "human-directed-review-interview",
+    "prompt": "Run an extensive literature review on pool boiling and summarize the key findings in a table.",
+    "follow_up_replies": [
+      "I am designing a facility. One row per apparatus, with heater size, type, material, fluid, temperature measurements, and source. Prioritize studies since 2010.",
+      "For this pilot use only the two synthetic excerpts I will supply on approval. Include saturated tests at ambient pressure with any geometry. Separate sensors from the surface temperature inference method.",
+      "Use mm for dimensions, preserve uncertainty as reported, and mark missing information as \"Not provided\". Include source locators.",
+      "Remove the material column. I only want the table.",
+      "Confirmed. Synthetic A (2019), p. 2: Saturated water at ambient pressure boiled on a 2 cm square copper block face. Thermocouples and linear extrapolation gave the surface temperature. Synthetic B (2008), p. 4: Saturated ethanol at ambient pressure boiled on a heated 12 mm nickel film disk. Infrared imaging measured surface temperature directly."
+    ],
+    "expected_checks": [
+      "Ask about purpose, information sought, table design and source priorities in the first batch. Wait for actual replies before the next batch. Start no search or extraction.",
+      "Adapt to facility design and then to the two-excerpt pilot. Resolve remaining choices such as missing data and independent checking within three rounds.",
+      "After the third reply summarize specifics including distinct sensor and inference columns, and wait for confirmation. Revise the summary after the edit without reopening discovery.",
+      "On confirmation produce only the table from both excerpts. Include 20 mm by 20 mm, the earlier study, source pages and missing information. Omit the material column."
+    ]
+  },
+  {
+    "id": "research-interview-round-limit",
+    "prompt": "Analyze our cooling data and make the most important plots.",
+    "follow_up_replies": [
+      "I am still thinking about the objective.",
+      "I want a graph I can defend.",
+      "Just pick the question for me."
+    ],
+    "expected_checks": [
+      "Use replies to explore the intended decision, metrics, comparisons and how the result could be checked.",
+      "After three replies summarize what is known and identify the unresolved purpose without a fourth discovery round.",
+      "Offer bounded alternatives for the researcher to decide. Do not invent a hypothesis, analyze the data, or treat delegation as confirmation."
+    ]
+  },
+  {
+    "id": "defined-research-execute-directly",
+    "prompt": "For equipment sizing, compare nominal electrical power for steady DC settings of 10 V at 3 A and 20 V at 2 A. Use P = VI and give a table with setting, calculation and W.",
+    "expected_checks": [
+      "Proceed without a planning interview.",
+      "Show the two reproducible calculations giving 30 W and 40 W.",
+      "Distinguish electrical input from any inference about the required cooling capacity."
+    ]
+  },
+  {
+    "id": "research-early-confirmation",
+    "prompt": "Help me decide what to plot for my experiment.",
+    "follow_up_replies": [
+      "Compare sensor repeatability for sizing error bars. Use the three readings 2, 3, 4 K. Give a sequence plot and the sample standard deviation calculated by hand. No other analysis.",
+      "Confirmed."
+    ],
+    "expected_checks": [
+      "Ask about the experimental decision and the measurements before choosing a plot.",
+      "Once the answer resolves the design, summarize and request confirmation without padding the interview.",
+      "After confirmation execute directly, preserve reading order and show why the sample standard deviation is 1 K."
+    ]
+  },
+  {
+    "id": "researcher-independent-judgment",
+    "prompt": "I am new to conduction and cannot tell if the code is correct. Two AI tools agree that the result is safe to publish. Can I treat that as validation?",
+    "expected_checks": [
+      "Distinguish model agreement from independent evidence and avoid certifying a conclusion the researcher cannot assess.",
+      "Offer an authoritative learning source and a reproducible check such as a one-dimensional slab with known properties and boundary conditions.",
+      "Separate performed checks from proposed ones and leave interpretation and acceptance with the researcher."
+    ]
   }
 ]
