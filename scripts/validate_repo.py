@@ -11,7 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 VERSION = "0.5.0"
 
-# Writing references owned by technical-research-writing-skills since v0.5.0.
+# Writing references owned by scientific-writing-skills since v0.5.0.
 # Neither the coordinator nor a focused sub-skill may carry a copy again.
 WRITING_REFERENCES = {
     "anti-formulaic-writing.md",
@@ -89,7 +89,7 @@ def validate_commands() -> None:
     }
     for command in commands:
         if command.stem in writing_commands:
-            fail(f"{command.relative_to(ROOT)} duplicates a command owned by technical-research-writing-skills")
+            fail(f"{command.relative_to(ROOT)} duplicates a command owned by scientific-writing-skills")
 
     for command in commands:
         text = command.read_text(encoding="utf-8")
@@ -224,6 +224,7 @@ def validate_skill_resources() -> None:
                 fail(f"{path} is missing manuscript-style safeguard: {phrase}")
 
     focused_skills = {
+        "research-result-verification": "Trace reported engineering quantities",
         "thermal-fluid-analysis": "Analyze thermal-fluid engineering systems",
         "research-data-analysis": "Design and analyze engineering experiments or simulations",
         "research-slide-design": "Design clean, graphics-first technical presentations",
@@ -232,7 +233,7 @@ def validate_skill_resources() -> None:
     for skill_name in ["research-writing-literature", "research-proposal-development",
                        "reviewer-author-loop", "research-mentor-review"]:
         if (ROOT / "skills" / skill_name).exists():
-            fail(f"skills/{skill_name} duplicates a skill owned by technical-research-writing-skills")
+            fail(f"skills/{skill_name} duplicates a skill owned by scientific-writing-skills")
     for skill_name, expected_description in focused_skills.items():
         skill_path = f"skills/{skill_name}/SKILL.md"
         focused_text = require_file(skill_path).read_text(encoding="utf-8")
@@ -252,11 +253,11 @@ def validate_skill_resources() -> None:
 
 
 def validate_writing_references_absent() -> None:
-    """Reject a writing reference that moved to technical-research-writing-skills."""
+    """Reject a writing reference that moved to scientific-writing-skills."""
     for path in sorted((ROOT / "skills").glob("*/references/*")):
         if path.name in WRITING_REFERENCES:
             fail(f"{path.relative_to(ROOT).as_posix()} duplicates a writing reference owned by "
-                 "technical-research-writing-skills; link to it there instead")
+                 "scientific-writing-skills; link to it there instead")
 
 
 def validate_reference_copies() -> None:

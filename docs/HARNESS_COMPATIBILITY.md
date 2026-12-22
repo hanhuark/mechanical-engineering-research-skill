@@ -69,7 +69,7 @@ relevant skill under `path/to/mechanical-engineering-research-skill/skills/`.
 Use `mechanical-engineering-research` for cross-cutting work and select the
 focused skill for analysis, data analysis, slides, or schematics. For
 writing, proposals, mentor review, or reviewer-author revision, use the
-companion technical-research-writing-skills suite. Preserve evidence
+companion scientific-writing-skills suite. Preserve evidence
 status, physical validity, units, assumptions, and claim boundaries.
 ```
 
